@@ -1,0 +1,407 @@
+<table style="width:95%;">
+	<tbody>
+		<tr>
+			<td>
+				<table align="right" style="width:60%; font-size:14px; font-family:times new roman,times,serif;">
+					<tbody>
+						<tr>
+							<td colspan="2" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								В Министерство образования Республики Тыва
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								от:
+							</td>
+							<td style="width: 90%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 10%; border: 0px solid; text-align: right; vertical-align: bottom"></td>
+							<td style="width: 90%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(фамилия, имя, отчество (при наличии))
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+						</tr>
+						<tr>
+							<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+					<tbody>
+						<tr>
+							<td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								Заявление
+							</td>
+						</tr>
+						<tr></tr>
+							<td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								о включении в список детей-сирот и детей, оставшихся без попечения
+								родителей, лиц из числа детей-сирот и детей, оставшихся без попечения
+								родителей, лиц, которые относились к категории детей-сирот и детей,
+								оставшихся без попечения родителей, лиц из числа детей-сирот и детей,
+								оставшихся без попечения родителей, и достигли возраста 23 лет, которые
+								подлежат обеспечению жилыми помещениями
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td style="width: 10%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">Я,</td>
+							<td colspan="2" style="width: 90%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${order.requester.lastName!''} ${order.requester.firstName!''}
+								${order.requester.patronymic!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 10%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;"></td>
+							<td colspan="2" style="width: 90%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(фамилия, имя, отчество (при наличии) заявителя)
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td colspan="3" style="width: 95%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								паспорт гражданина Российской Федерации или иной документ, удостоверяющий личность:
+							</td>
+						</tr>
+						<tr>
+							<td colspan="3" style="width: 95%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${order.requester.document.series!''}, ${order.requester.document.number!''},
+								${order.requester.document.dateOfIssue!''}, ${order.requester.document.authority!''};
+							</td>
+						</tr>
+						<tr>
+							<td colspan="3" style="text-align: center; font-size: 10pt">
+								(серия, номер, когда и кем выдан)
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								зарегистрирован(а) по месту жительства (месту пребывания) по адресу:
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${order.requester.registrationAddress!''}
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								номер телефона, адрес электронной почты:
+							</td>
+						</tr>
+						<tr></tr>
+							<td style="width: 100%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${order.requester.mobilePhone!''}, ${order.requester.email!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(указывается при наличии)
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">являюсь:</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								___законным представителем ребенка-сироты или ребенка, оставшегося
+								без попечения родителей,
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								___законным представителем недееспособного или ограниченного в
+								дееспособности лица из числа детей-сирот и детей, оставшихся без
+								попечения родителей, лица, которое относилось к категории
+								детей-сирот и детей, оставшихся без попечения родителей, лиц из
+								числа детей-сирот и детей, оставшихся без попечения родителей, и
+								достигло возраста 23 лет,
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								___ребенком-сиротой или ребенком, оставшимся без попечения
+								родителей, приобретшим полную дееспособность до достижения
+								совершеннолетия, на основании
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								___ лицом из числа детей-сирот и детей, оставшихся без попечения
+								родителей,
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								___ лицом, которое относилось к категории детей-сирот и детей,
+								оставшихся без попечения родителей, лиц из числа детей-сирот и
+								детей, оставшихся без попечения родителей, и достигло возраста 23
+								лет,
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								___ представителем, действующим на основании доверенности,
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+					<tbody>
+						<tr>
+							<td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								прошу включить в список детей-сирот и детей, оставшихся без попечения
+								родителей, лиц из числа детей-сирот и детей, оставшихся без попечения
+								родителей, лиц, которые относились к категории детей-сирот и детей,
+								оставшихся без попечения родителей, лиц из числа детей-сирот и детей,
+								оставшихся без попечения родителей, и достигли возраста 23 лет, которые
+								подлежат обеспечению жилыми помещениями (далее - список)
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<#list form.cloneablePanel_0 as childInfo>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td colspan="2" style="width: 95%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								${childInfo?counter}. ${childInfo.textfield_8!''} ${childInfo.textfield_9!''} ${childInfo.textfield_10!''}, ${childInfo.datefield_0!''}
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 95%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(фамилия, имя, отчество (при наличии) (число, месяц и год рождения)
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 47.5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								паспорт гражданина Российской Федерации:
+							</td>
+							<td style="width: 47.5%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${childInfo.textfield_14!''} ${childInfo.textfield_15!''} ${childInfo.datefield_1!''} ${childInfo.textfield_16!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 47.5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+							</td>
+							<td style="width: 47.5%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(серия, номер, когда и кем выдан)
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 95%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								зарегистрирован(а) по месту жительства (месту пребывания) по адресу:
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 95%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${childInfo.textfield_12!''}
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 95%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								место проживания:
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 95%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${childInfo.textfield_13!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 47.5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								страховой номер индивидуального лицевого счета (СНИЛС):
+							</td>
+							<td style="width: 47.5%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+							${childInfo.textfield_11!''}
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				</#list>
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+					<tbody>
+						<tr>
+							<td colspan="2"  style="border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								в связи с тем, что ребенок-сирота или ребенок, оставшийся без попечения
+								родителей, лицо из числа детей-сирот и детей, оставшихся без попечения
+								родителей, не является нанимателем жилого помещения по договору
+								социального найма, или членом семьи нанимателя жилого помещения по
+								договору социального найма, или собственником жилого помещения, в связи с
+								тем, что ребенок-сирота или ребенок, оставшийся без попечения родителей,
+								лицо из числа детей-сирот и детей, оставшихся без попечения родителей,
+								является нанимателем жилого помещения по договору социального найма, или
+								членом семьи нанимателя жилого помещения по договору социального найма,
+								или собственником жилого помещения и его проживание в ранее занимаемом
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 50%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								жилом помещении признано невозможным,
+							</td>
+							<td style="width: 50%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${form.textfield_4!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 50%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;"></td>
+							</td>
+							<td style="width: 50%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(реквизиты договора социального найма, документа, подтверждающего
+								право собственности)
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 100%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${form.textfield_5!''}
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 100%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(наименование органа, принявшего решение о
+								признании невозможности проживания в ранее занимаемом жилом помещении,
+								реквизиты документа о признании невозможности проживания в ранее
+								занимаемом жилом помещении)
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 100%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${form.textfield_7!''}
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 100%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								(реквизиты документа о признании невозможности проживания в ранее занимаемом жилом помещении)
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+					<tbody>
+						<tr>
+							<td colspan="2" style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								Жилое помещение специализированного жилищного фонда по договору найма
+								специализированных жилых помещений предпочтительно предоставить в _______
+								году (указывается при наличии заявления в письменной форме от лиц из числа
+								детей-сирот и детей, оставшихся без попечения родителей, о предоставлении
+								им жилого помещения по окончании срока пребывания в образовательных
+								организациях, организациях социального обслуживания, учреждениях системы
+								здравоохранения и иных учреждениях, создаваемых в установленном законом
+								порядке для детей-сирот и детей, оставшихся без попечения родителей, а
+								также по завершении получения профессионального образования, либо
+								окончании прохождения военной службы по призыву, либо окончании отбывания
+								наказания в исправительных учреждениях)
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+					<tbody>
+						<tr>
+							<td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								в
+							</td>
+							<td style="width: 95%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${form.textfield_6!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+							</td>
+							<td style="width: 95%; border: 0px solid; text-align: left; vertical-align: top; font-size: 12pt;">
+								(указать муниципальное образование, на территории которого
+								предпочтительно предоставление жилого помещения, в случае, если законом субъекта Российской Федерации
+								установлено такое право)</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								К заявлению прилагаю следующие документы:<br />
+								1.<br />
+								2.<br />
+								3.<br />
+								4.<br />
+								5.<br />
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tbody>
+						<tr>
+							<td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								Я,
+							</td>
+							<td style="width: 90%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								даю согласие на обработку и использование моих персональных данных, содержащихся в настоящем заявлении и в представленных мною документах.
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2" style="width: 100%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								Я предупрежден(на) об ответственности за представление недостоверных либо скаженных сведений.
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tr>
+						<td style="width: 45%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+						<td style="width: 10%; border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+						<td style="width: 45%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+					</tr>
+					<tr>
+						<td style="width: 45%; border-bottom: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">(подпись)</td>
+						<td style="width: 10%; border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+						<td style="width: 45%; border-bottom: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">(дата)</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</tbody>
+</table>

@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="UTF-8" />
+    <style>
+        table {
+            border-collapse: collapse;
+            border: none;
+            margin: auto;
+            width: 210mm;
+        }
+        
+        td {
+            font-family: 'times new roman', times, serif;
+            font-size: 14px;
+        }
+
+        .all-tr {
+            height: 18px;
+        }
+
+        .main-text-td {
+            height: 18px;
+            vertical-align: bottom;
+            font-size: 14px;
+            text-align: justify;
+            text-indent: 20px;
+        }
+
+        .title-td {
+            height: 18px;
+            vertical-align: middle;
+            font-weight: bold;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .full-border-td {
+            vertical-align: middle;
+            font-size: 14px;
+            text-align: justify;
+            border: 1px solid;
+        }
+
+        .border-bottom-td {
+            border-bottom: 1px solid;
+            vertical-align: bottom;
+            text-align: justify;
+            font-size: 14px;
+        }
+
+        .add-text-td {
+            vertical-align: top;
+            text-align: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <table>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3">В орган опеки и попечительства </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="border-bottom-td">
+                    <#if ved_title??>${ved_title}</#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="border-bottom-td">
+                    <#if surname_1??>${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if></#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="add-text-td">(фамилия, имя, отчество заявителя - законного
+                    представителя несовершеннолетнего (родителя, опекуна, усыновителя) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3">проживающего по адресу:</td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="border-bottom-td">
+                    <#if app_rep_address_fullAddress??>${app_rep_address_fullAddress}</#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3">документ, удостоверяющий личность:</td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="border-bottom-td">
+                    <#if doc_name_1??>${doc_name_1}: серия ${series_1}, номер ${number_1},</#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="add-text-td">(вид документа, серия, номер)</td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="border-bottom-td">
+                    <#if doc_name_1??>выдан ${issued_by_1}(${issued_code_1}) от ${issued_date_1}</#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td colspan="3" class="add-text-td">(кем и когда выдан) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+                <td>тел.</td>
+                <td colspan="2" class="border-bottom-td">
+                    <#if phone_1??>${phone_1}</#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="11" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="11" class="title-td">Заявление </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="11" />
+            </tr>
+            <#if question_6 == "Да">
+                <#if question_7??>
+                    <#if question_7 == "Нет">
+                        <!--Шаблон из приложения 2 (если заявление подается родителем, опекуном, представителем)-->
+                        <tr class="all-tr">
+                            <td colspan="11" class="main-text-td">Прошу Вас выдать предварительное разрешение на совершение сделки (купли-продажи обмена,
+                                залога, мены)
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="7" class="border-bottom-td">
+                                <#if quarterType??>${quarterType}</#if>
+                            </td>
+                            <td colspan="2" style="text-align: right;">общей площадью</td>
+                            <td class="border-bottom-td">
+                                <#if Area??>${Area}</#if>
+                            </td>
+                            <td>кв. м,</td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="8" class="add-text-td">
+                                (вид объекта недвижимости (квартира, дом, комната)
+                            </td>
+                            <td colspan="3" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="3">жилой площадью</td>
+                            <td class="border-bottom-td" />
+                            <td colspan="7" class="main-text-td">кв. м, расположенной(ого) по адресу:</td></td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td"> 
+                                <#if fullAddress??>${fullAddress}</#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td>в</td>
+                            <td colspan="3" class="border-bottom-td" />
+                            <td colspan="7">, принадлежащей несовершеннолетнему(-ей, -им) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td />
+                            <td colspan="3" class="add-text-td">(доля в праве) </td>
+                            <td colspan="7" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td">
+                                <#if Fam??>${Fam} ${Im}<#if Otch??> ${Otch}</#if>, ${Birthdate}</#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения (полностью) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2">на основании </td>
+                            <td colspan="9" class="border-bottom-td" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2" />
+                            <td colspan="9" class="add-text-td">(основание возникновения права) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td>в связи с </td>
+                            <td colspan="10" class="border-bottom-td" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2" />
+                            <td colspan="9" class="add-text-td">(указать причину совершения сделки) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="main-text-td">С условием: </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="4">- Одновременной сделки </td>
+                            <td colspan="7" class="border-bottom-td">
+                                <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                    ${question_3}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="4" />
+                                
+                            <td colspan="7" class="add-text-td">(указать вид сделки (купли-продажи, мены, залога,
+                                дарения)) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td">
+                                <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                    ${quarterType2}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(указать вид приобретаемого объекта недвижимости:
+                                (квартира, дом, комната)) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="3">общей площадью</td>
+                            <td class="border-bottom-td">
+                                <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                    ${Area2}
+                                </#if>
+                            </td>
+                            <td colspan="3" style="text-align: right;">кв. м, жилой площадью </td>
+                            <td class="border-bottom-td" />
+                            <td colspan="2">кв. м, </td>
+                            <td colspan="3" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="5">расположенной(ого) по адресу:</td>
+                            <td colspan="6" class="border-bottom-td">
+                                <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                    ${fullAddress2}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2">с оформлением </td>
+                            <td colspan="2" class="border-bottom-td" />
+                            <td colspan="7">доли на имя несовершеннолетнего(-ей) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения (полностью) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="4">- Последующей сделки </td>
+                            <td colspan="7" class="border-bottom-td">
+                                <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                    ${question_3}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="4"></td>
+                            <td colspan="7" class="add-text-td">(указать вид сделки (купли-продажи, мены, залога,
+                                дарения)) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td">
+                                <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                    ${quarterType2}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(указать вид приобретаемого объекта недвижимости:
+                                (квартира, дом, комната)) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="3">общей площадью</td>
+                            <td class="border-bottom-td">
+                                <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                    ${Area2}
+                                </#if>
+                            </td>
+                            <td colspan="3" style="text-align: right;">кв. м, жилой площадью </td>
+                            <td class="border-bottom-td" />
+                            <td colspan="2">кв. м, </td>
+                            <td colspan="3" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="5">расположенной(ого) по адресу:</td>
+                            <td colspan="6" class="border-bottom-td">
+                                <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                    ${fullAddress2}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2">с оформлением </td>
+                            <td colspan="2"  class="border-bottom-td" />
+                            <td colspan="7">доли на имя несовершеннолетнего(-ей) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения , полностью) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11">- Перечисления денежных средств от сделки на счет несовершеннолетнего </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td">
+                                <#if question_3 == "Продажа жилого помещения с перечислением денежных средств от продажи на банковский счёт">
+                                    <#if BankName??>
+                                        Банк: ${BankName}, БИК: ${BankBIK}, корреспондентский счёт: ${BankCorr}
+                                    <#elseif bank_details??>
+                                        Банк: ${bank_details?substring(11)}, БИК: ${bank_details?substring(0, 9)}
+                                    </#if>
+                                    , номер счета ${account_number}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(указать реквизиты счета) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="main-text-td">Согласие всех заинтересованных лиц имеется, жилищные права и интересы
+                                несовершеннолетнего будут соблюдены. </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="main-text-td">Обязуюсь после государственной регистрации права собственности на жилое помещение в
+                                органе, осуществляющем государственную регистрацию прав на недвижимое имущество и сделок с ним,
+                                представить в орган опеки и попечительства муниципального района копию документа, подтверждающего
+                                право несовершеннолетнего(-ей, -их) на доли в праве собственности. </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" />
+                        </tr>
+                    <#elseif question_7 == "Да">
+                        <!--Шаблон из приложения 2.1 (если у ребенка имеется второй родитель)-->
+                        <tr class="all-tr">
+                            <td colspan="11" class="main-text-td">
+                                Прошу Вас выдать предварительное разрешение на дачу согласия на совершение сделки несовершеннолетним ребенком
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td">
+                                <#if Fam??>${Fam} ${Im}<#if Otch??> ${Otch}</#if>, ${Birthdate}</#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(ФИО, год рождения) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11">по отчуждению принадлежащего ему имущества (купли-продажи, обмена, залога, мены) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="7" class="border-bottom-td">
+                                <#if quarterType??>${quarterType}</#if>
+                            </td>
+                            <td colspan="2">общей площадью </td>
+                            <td class="border-bottom-td">
+                                <#if Area??>${Area}</#if>
+                            </td>
+                            <td>кв. м,</td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="7" class="add-text-td">
+                                (вид объекта недвижимости (квартира, дом, комната)
+                            </td>
+                            <td colspan="4" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="3" >жилой площадью </td>
+                            <td class="border-bottom-td" />
+                            <td colspan="7" class="main-text-td">кв. м, расположенной(ого) по адресу:</td></td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td">
+                                <#if fullAddress??>${fullAddress}</#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td>в</td>
+                            <td colspan="2" class="border-bottom-td" />
+                            <td colspan="8" class="main-text-td">, принадлежащей несовершеннолетнему(-ей, -им) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td />
+                            <td colspan="2" class="add-text-td">(доля в праве) </td>
+                            <td colspan="8" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="border-bottom-td">
+                                test
+                                <#if Fam??>
+                                    ${Fam} ${Im}
+                                    <#if Otch??> ${Otch}</#if>, ${Birthdate}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения (полностью)) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2">на основании </td>
+                            <td colspan="9" class="border-bottom-td" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td />
+                            <td colspan="10" class="add-text-td">(основание возникновения права) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2">в связи с </td>
+                            <td colspan="9" class="border-bottom-td" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="2"/>
+                            <td colspan="9" class="add-text-td">(указать причину совершения сделки) </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" />
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" class="main-text-td">Согласие всех заинтересованных лиц имеется, жилищные права и интересы
+                                несовершеннолетнего будут соблюдены. </td>
+                        </tr>
+                        <tr class="all-tr">
+                            <td colspan="11" />
+                        </tr>
+                    </#if>
+                <#else>
+                    <tr class="all-tr">
+                        <td colspan="11" class="main-text-td">Прошу Вас выдать предварительное разрешение на совершение сделки (купли-продажи обмена,
+                            залога, мены) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="6" class="border-bottom-td">
+                            <#if quarterType??>${quarterType}</#if>
+                        </td>
+                        <td colspan="2" style="text-align: right;">общей площадью</td>
+                        <td class="border-bottom-td">
+                            <#if Area??>${Area}</#if>
+                        </td>
+                        <td>кв. м,</td>
+                        <td />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="6" class="add-text-td">
+                            (вид объекта недвижимости (квартира, дом, комната)
+                        </td>
+                        <td colspan="5" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="3">жилой площадью </td>
+                        <td class="border-bottom-td" />
+                        <td colspan="7" class="main-text-td">кв. м, расположенной(ого) по адресу:</td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="border-bottom-td">
+                            <#if fullAddress??>${fullAddress}</#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td>в</td>
+                        <td colspan="3" class="border-bottom-td" />
+                        <td colspan="7">, принадлежащей несовершеннолетнему(-ей, -им) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td />
+                        <td colspan="3" class="add-text-td">(доля в праве) </td>
+                        <td colspan="7" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="border-bottom-td">
+                            <#if Fam??>${Fam} ${Im}<#if Otch??> ${Otch}</#if>, ${Birthdate}</#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения (полностью) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="2">на основании </td>
+                        <td colspan="9" class="border-bottom-td" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="2" />
+                        <td colspan="9" class="add-text-td">(основание возникновения права) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td>в связи с </td>
+                        <td colspan="10" class="border-bottom-td" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="2" />
+                        <td colspan="9" class="add-text-td">(указать причину совершения сделки) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="main-text-td">С условием: </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="4">- Одновременной сделки </td>
+                        <td colspan="7" class="border-bottom-td">
+                            <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                ${question_3}
+                            </#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="4" />
+                        <td colspan="7" class="add-text-td">(указать вид сделки (купли-продажи, мены, залога,
+                            дарения)) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="border-bottom-td">
+                            <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                ${quarterType2}
+                            </#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="add-text-td">(указать вид приобретаемого объекта недвижимости:
+                            (квартира, дом, комната)) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="3">общей площадью</td>
+                        <td class="border-bottom-td">
+                            <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                ${Area2}
+                            </#if>
+                        </td>
+                        <td colspan="3" style="text-align: right;">кв. м, жилой площадью </td>
+                        <td class="border-bottom-td" />
+                        <td colspan="2">кв. м, </td>
+                        <td colspan="3" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="5">расположенной(ого) по адресу:</td>
+                        <td colspan="6" class="border-bottom-td">
+                            <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                                ${fullAddress2}
+                            </#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="2">с оформлением </td>
+                        <td colspan="2" class="border-bottom-td" />
+                        <td colspan="7">доли на имя несовершеннолетнего(-ей) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="border-bottom-td" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения (полностью) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="4">- Последующей сделки </td>
+                        <td colspan="7" class="border-bottom-td">
+                            <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                ${question_3}
+                            </#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="4" />
+                            
+                        <td colspan="7" class="add-text-td">(указать вид сделки (купли-продажи, мены, залога,
+                            дарения)) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="border-bottom-td">
+                            <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                ${quarterType2}
+                            </#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="add-text-td">(указать вид приобретаемого объекта недвижимости:
+                            (квартира, дом, комната)) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="3">общей площадью</td>
+                        <td class="border-bottom-td">
+                            <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                ${Area2}
+                            </#if>
+                        </td>
+                        <td colspan="3" style="text-align: right;">кв. м, жилой площадью </td>
+                        <td class="border-bottom-td" />
+                        <td colspan="2">кв. м, </td>
+                        <td colspan="3" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="5">расположенной(ого) по адресу:</td>
+                        <td colspan="6" class="border-bottom-td">
+                            <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                                ${fullAddress2}
+                            </#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="2">с оформлением </td>
+                        <td colspan="2"  class="border-bottom-td" />
+                        <td colspan="7">доли на имя несовершеннолетнего(-ей) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="border-bottom-td" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения , полностью) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11">- Перечисления денежных средств от сделки на счет несовершеннолетнего </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="border-bottom-td">
+                            <#if question_3 == "Продажа жилого помещения с перечислением денежных средств от продажи на банковский счёт">
+                                <#if BankName??>
+                                    Банк: ${BankName}, БИК: ${BankBIK}, корреспондентский счёт: ${BankCorr}
+                                <#elseif bank_details??>
+                                    Банк: ${bank_details?substring(11)}, БИК: ${bank_details?substring(0, 9)}
+                                </#if>
+                                , номер счета ${account_number}
+                            </#if>
+                        </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="add-text-td">(указать реквизиты счета) </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" />
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="main-text-td">Согласие всех заинтересованных лиц имеется, жилищные права и интересы
+                            несовершеннолетнего будут соблюдены. </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" class="main-text-td">Обязуюсь после государственной регистрации права собственности на жилое помещение в
+                            органе, осуществляющем государственную регистрацию прав на недвижимое имущество и сделок с ним,
+                            представить в орган опеки и попечительства муниципального района копию документа, подтверждающего
+                            право несовершеннолетнего(-ей, -их) на доли в праве собственности. </td>
+                    </tr>
+                    <tr class="all-tr">
+                        <td colspan="11" />
+                    </tr>
+                </#if>
+            <#elseif question_6 == "Нет">
+                <tr class="all-tr">
+                    <td class="main-text-td">Я, </td>
+                    <td colspan="6" class="border-bottom-td">
+                        <#if surname_1??>${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if></#if>
+                    </td>
+                    <td colspan="4">намерен(а) совершить сделку (купли-продажи, обмена, залога, мены)</td>
+                </tr>
+                <tr class="all-tr">
+                    <td />
+                    <td colspan="6" class="add-text-td">(Ф.И.О.) </td>
+                    <td colspan="4"/>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="border-bottom-td">
+                        <#if quarterType??>${quarterType}</#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="add-text-td">
+                        (вид объекта недвижимости (квартира, дом, комната, земельный участок, гараж)
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align: left;">общей площадью</td>
+                    <td class="border-bottom-td">
+                        <#if Area??>${Area}</#if>
+                    </td>
+                    <td colspan="3" style="text-align: center;">кв. м, жилой площадью </td>
+                    <td class="border-bottom-td" />
+                    <td colspan="3">кв. м,</td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="5" style="text-align: left;">расположенной(ого) по адресу:</td>
+                    <td colspan="6" class="border-bottom-td">
+                        <#if fullAddress??>${fullAddress}</#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td>в</td>
+                    <td colspan="2" class="border-bottom-td" />
+                    <td colspan="5">, принадлежащей мне на основании</td>
+                    <td colspan="3" class="border-bottom-td" />
+                </tr>
+                <tr class="all-tr">
+                    <td/>
+                    <td colspan="2" class="add-text-td">(доля в праве) </td>
+                    <td colspan="5" />
+                    <td colspan="3" class="add-text-td">(основание возникновения права) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td>в связи с </td>
+                    <td colspan="10" class="border-bottom-td" />
+                </tr>
+                <tr class="all-tr">
+                    <td/>
+                    <td colspan="10" class="add-text-td">(указать причину совершения сделки) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="main-text-td">С условием: </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="4">- Одновременной сделки </td>
+                    <td colspan="7" class="border-bottom-td">
+                        <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                            ${question_3}
+                        </#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="4" />
+                    <td colspan="7" class="add-text-td">(указать вид сделки (купли-продажи, мены, залога,
+                        дарения)) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="border-bottom-td">
+                        <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                            ${quarterType2}
+                        </#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="add-text-td">(указать вид приобретаемого объекта недвижимости:
+                        (квартира, дом, комната)) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="3">общей площадью</td>
+                    <td class="border-bottom-td">
+                        <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                            ${Area2}
+                        </#if>
+                    </td>
+                    <td colspan="3" style="text-align: right;">кв. м, жилой площадью </td>
+                    <td class="border-bottom-td" />
+                    <td colspan="2">кв. м, </td>
+                    <td colspan="3" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="5">расположенной(ого) по адресу:</td>
+                    <td colspan="6" class="border-bottom-td">
+                        <#if question_3 == "Продажа или обмен жилого помещения с одновременной покупкой или обменом на жилое помещение">
+                            ${fullAddress2}
+                        </#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="2">с оформлением </td>
+                    <td colspan="2" class="border-bottom-td" />
+                    <td colspan="7">доли на моё имя</td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="border-bottom-td" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="add-text-td">(Ф.И.О. дата рождения , полностью) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td />
+                    <td colspan="2" />
+                    <td />
+                    <td colspan="2" />
+                    <td colspan="5" />
+                    <td />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="4">- Предварительной сделки </td>
+                    <td colspan="7" class="border-bottom-td" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="3" />
+                    <td colspan="8" class="add-text-td">(указать вид сделки (купли-продажи, мены, залога,
+                        дарения)) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="border-bottom-td" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="add-text-td">(указать вид приобретаемого объекта недвижимости:
+                        (квартира, дом, комната)) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="3">общей площадью</td>
+                    <td class="border-bottom-td" />
+                    <td colspan="3" style="text-align: right;">кв. м, жилой площадью </td>
+                    <td class="border-bottom-td" />
+                    <td colspan="2">кв. м, </td>
+                    <td colspan="3" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="5">расположенной(ого) по адресу:</td>
+                    <td colspan="6" class="border-bottom-td" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="2">с оформлением </td>
+                    <td colspan="2" class="border-bottom-td" />
+                    <td colspan="7">доли на моё имя</td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="border-bottom-td" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="4">- Последующей сделки </td>
+                    <td colspan="7" class="border-bottom-td">
+                        <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                            ${question_3}
+                        </#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="4" />  
+                    <td colspan="7" class="add-text-td">(указать вид сделки (купли-продажи, мены, залога,
+                        дарения)) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="border-bottom-td">
+                        <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                            ${quarterType2}
+                        </#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="add-text-td">(указать вид приобретаемого объекта недвижимости:
+                        (квартира, дом, комната)) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="3">общей площадью</td>
+                    <td class="border-bottom-td">
+                        <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                            ${Area2}
+                        </#if>
+                    </td>
+                    <td colspan="3" style="text-align: right;">кв. м, жилой площадью </td>
+                    <td class="border-bottom-td" />
+                    <td colspan="2">кв. м, </td>
+                    <td colspan="3" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="5">расположенной(ого) по адресу:</td>
+                    <td colspan="6" class="border-bottom-td">
+                        <#if question_3 == "Продажа жилого помещения с последующим приобретением жилого помещения">
+                            ${fullAddress2}
+                        </#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="2">с оформлением </td>
+                    <td colspan="2" class="border-bottom-td" />
+                    <td colspan="7">доли на моё имя</td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11">- Перечисления денежных средств от сделки на счет несовершеннолетнего</td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="border-bottom-td">
+                        <#if question_3 == "Продажа жилого помещения с перечислением денежных средств от продажи на банковский счёт">
+                            <#if BankName??>
+                                Банк: ${BankName}, БИК: ${BankBIK}, корреспондентский счёт: ${BankCorr}
+                            <#elseif bank_details??>
+                                Банк: ${bank_details?substring(11)}, БИК: ${bank_details?substring(0, 9)}
+                            </#if>
+                            , номер счета ${account_number}
+                        </#if>
+                    </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="add-text-td">(указать реквизиты счета) </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" />
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" class="main-text-td">Считаю, что мои имущественные интересы будут соблюдены. </td>
+                </tr>
+                <tr class="all-tr">
+                    <td colspan="11" />
+                </tr>
+            </#if>
+            <tr class="all-tr">
+                <td class="main-text-td">Я, </td>
+                <td colspan="10" class="border-bottom-td">
+                    <#if surname_1??>${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if></#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td />
+                <td colspan="10" class="add-text-td">(фамилия, имя, отчество (при наличии)) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="11">даю согласие на обработку и использование моих персональных данных, содержащихся в
+                    настоящем заявлении и в представленных мною документах. </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="11" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="border-bottom-td">
+                    ${.vars["StatementDate"]}
+                </td>
+                <td>г.</td>
+                <td />
+                <td colspan="4" class="border-bottom-td">
+                    <#if surname_1??>${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if></#if>
+                </td>
+                <td />
+                <td colspan="2" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="4" />
+                <td colspan="4" class="add-text-td">(Ф.И.О. полностью)
+                <td />
+                <td colspan="2" class="add-text-td">(подпись) </td>
+            </tr>
+            <tr class="all-tr">
+                <td style="width: 5%;" />
+                <td style="width: 5%;" />
+                <td style="width: 5%;" />
+                <td style="width: 5%;" />
+                <td style="width: 5%;" />
+                <td style="width: 8%;" />
+                <td style="width: 8%;" />
+                <td style="width: 8%;" />
+                <td style="width: 8%;" />
+                <td style="width: 8%;" />
+                <td style="width: 35%;" />
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

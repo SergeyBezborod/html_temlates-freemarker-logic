@@ -1,0 +1,508 @@
+<table align="center" style="width: 210mm;">
+    <tbody>
+        <tr style="height: 16px;">
+            <td style="width: 100%; border: 0px solid;">
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 5%; border: 0px solid; text-align: left;">от</td>
+                            <td style="width: 15%; border-bottom: 1px solid; text-align: center;">${.vars["StatementDate"]}</td>
+                            <td style="width: 5%; border: 0px solid; text-align: left;">№</td>
+                            <td style="width: 15%; border-bottom: 1px solid; text-align: center;">${.vars["message.caseNumber"]}</td>
+                            <td rowspan="2" style="width: 60%; border: 0px solid; text-align: center;">
+                                Министру области - председателю комитета
+                                культурного наследия Саратовской области
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td colspan="5"> </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td colspan="4"> </td>
+                            <td style="width: 60%; border: 0px solid; text-align: center;">
+                                410056, г. Саратов, ул. им. Мичурина И.В., 86
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="border: 0px solid; text-align: center; vertical-align: bottom;">
+                                <b>ЗАЯВЛЕНИЕ</b>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td style="border: 0px solid; text-align: center; vertical-align: bottom;">
+                                <b>о выдаче копии задания (разрешения) по сохранению объекта культурного наследия</b>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td style="border: 0px solid; text-align: center; vertical-align: bottom;">
+                                <b>(памятника истории и культуры) народов Российской Федерации</b>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom;">
+                                Организация-заявитель
+                            </td>
+                            <td style="width: 75%; border-bottom: 1px solid; text-align: center;">
+                                <#if fullname_2??>
+                                    ${fullname_2}
+                                <#elseif surname_2??>
+                                    ${surname_2} ${firstname_2} <#if middlename_2??>${middlename_2}</#if>
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td
+                                style="width: 25%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                            </td>
+                            <td
+                                style="width: 75%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (наименование юридического лица с указанием его организационно-правовой формы или
+                                фамилия, имя, отчество (при наличии) - для физического лица)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center"
+                    style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 25%; border: 0px solid; text-align: center; vertical-align: bottom;">
+                                ИНН
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(0,1)??>${inn_2?substring(0, 1)}</#if><#elseif innip_2??><#if innip_2?substring(0,1)??>${innip_2?substring(0, 1)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(1,2)??>${inn_2?substring(1, 2)}</#if><#elseif innip_2??><#if innip_2?substring(1,2)??>${innip_2?substring(1, 2)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(2,3)??>${inn_2?substring(2, 3)}</#if><#elseif innip_2??><#if innip_2?substring(2,3)??>${innip_2?substring(2, 3)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(3,4)??>${inn_2?substring(3, 4)}</#if><#elseif innip_2??><#if innip_2?substring(3,4)??>${innip_2?substring(3, 4)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(4,5)??>${inn_2?substring(4, 5)}</#if><#elseif innip_2??><#if innip_2?substring(4,5)??>${innip_2?substring(4, 5)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(5,6)??>${inn_2?substring(5, 6)}</#if><#elseif innip_2??><#if innip_2?substring(5,6)??>${innip_2?substring(5, 6)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(6,7)??>${inn_2?substring(6, 7)}</#if><#elseif innip_2??><#if innip_2?substring(6,7)??>${innip_2?substring(6, 7)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(7,8)??>${inn_2?substring(7, 8)}</#if><#elseif innip_2??><#if innip_2?substring(7,8)??>${innip_2?substring(7, 8)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(8,9)??>${inn_2?substring(8, 9)}</#if><#elseif innip_2??><#if innip_2?substring(8,9)??>${innip_2?substring(8, 9)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?substring(9,10)??>${inn_2?substring(9, 10)}</#if><#elseif innip_2??><#if innip_2?substring(9,10)??>${innip_2?substring(9, 10)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?length gt 10>${inn_2?substring(10, 11)}</#if><#elseif innip_2??><#if innip_2?length gt 10>${innip_2?substring(10, 11)}</#if></#if></td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;"><#if inn_2??><#if inn_2?length gt 11>${inn_2?substring(11, 12)}</#if><#elseif innip_2??><#if innip_2?length gt 11>${innip_2?substring(11, 12)}</#if></#if></td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center"
+                    style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 25%; border: 0px solid; text-align: center; vertical-align: bottom;">
+                                ОГРН/ОГРНИП
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(0, 1)??>
+                                        ${ogrn_2?substring(0, 1)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(0, 1)??>
+                                        ${ogrnip_2?substring(0, 1)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(1, 2)??>
+                                        ${ogrn_2?substring(1, 2)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(1, 2)??>
+                                        ${ogrnip_2?substring(1, 2)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(2, 3)??>
+                                        ${ogrn_2?substring(2, 3)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(2, 3)??>
+                                        ${ogrnip_2?substring(2, 3)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(3, 4)??>
+                                        ${ogrn_2?substring(3, 4)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(3, 4)??>
+                                        ${ogrnip_2?substring(3, 4)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(4, 5)??>
+                                        ${ogrn_2?substring(4, 5)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(4, 5)??>
+                                        ${ogrnip_2?substring(4, 5)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(5, 6)??>
+                                        ${ogrn_2?substring(5, 6)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(5, 6)??>
+                                        ${ogrnip_2?substring(5, 6)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(6, 7)??>
+                                        ${ogrn_2?substring(6, 7)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(6, 7)??>
+                                        ${ogrnip_2?substring(6, 7)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(7, 8)??>
+                                        ${ogrn_2?substring(7, 8)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(7, 8)??>
+                                        ${ogrnip_2?substring(7, 8)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(8, 9)??>
+                                        ${ogrn_2?substring(8, 9)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(8, 9)??>
+                                        ${ogrnip_2?substring(8, 9)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(9, 10)??>
+                                        ${ogrn_2?substring(9, 10)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(9, 10)??>
+                                        ${ogrnip_2?substring(9, 10)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(10, 11)??>
+                                        ${ogrn_2?substring(10, 11)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(10, 11)??>
+                                        ${ogrnip_2?substring(10, 11)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(11, 12)??>
+                                        ${ogrn_2?substring(11, 12)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(11, 12)??>
+                                        ${ogrnip_2?substring(11, 12)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?substring(12, 13)??>
+                                        ${ogrn_2?substring(12, 13)}
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?substring(12, 13)??>
+                                        ${ogrnip_2?substring(12, 13)}
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?length gt 13>
+                                        <#if ogrn_2?substring(13, 14)??>
+                                            ${ogrn_2?substring(13, 14)}
+                                        </#if>
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?length gt 13>
+                                        <#if ogrnip_2?substring(13, 14)??>
+                                            ${ogrnip_2?substring(13, 14)}
+                                        </#if>
+                                    </#if>
+                                </#if>
+                            </td>
+                            <td style="width: 5%; border: 1px solid; text-align: center;">
+                                <#if ogrn_2??>
+                                    <#if ogrn_2?length gt 13>
+                                        <#if ogrn_2?substring(14, 15)??>
+                                            ${ogrn_2?substring(14, 15)}
+                                        <#else>
+                                        </#if>
+                                    <#else>
+                                    </#if>
+                                <#elseif ogrnip_2??>
+                                    <#if ogrnip_2?length gt 13>
+                                        <#if ogrnip_2?substring(14, 15)??>
+                                            ${ogrnip_2?substring(14, 15)}
+                                        <#else>
+                                        </#if>
+                                    <#else>
+                                    </#if>
+                                </#if>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center"
+                    style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td colspan="3" style="width: 30%; border: 0px solid; text-align: left; vertical-align: bottom; border-collapse: collapse;">
+                                Просит предоставить копию(и) задания (разрешения) на проведение работ по сохранению объекта культурного наследия:
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td style="width: 40%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                                <#if number_permission??>
+                                    ${number_permission}
+                                <#elseif number_order??>
+                                    ${number_order}
+                                </#if>
+                            </td>
+                            <td style="width: 40%; border: 0px solid; text-align: left; vertical-align: bottom;"></td>
+                            <td style="width: 20%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                                <#if date_permission??>
+                                    ${date_permission}
+                                <#elseif date_order??>
+                                    ${date_order}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">Регистрационный номер</td>
+                            <td style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;"></td>
+                            <td style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">Дата выдачи</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center"
+                    style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom;">
+                                в
+                            </td>
+                            <td style="width: 10%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                                1
+                            </td>
+                            <td style="width: 85%; border: 0px solid; text-align: left; vertical-align: bottom;">
+                                экземпляре.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;"> </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"> </td>
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;"> </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"> </td>
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;"> </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (Должность)</td>
+                            <td
+                                style="width: 5%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                            </td>
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (Подпись)</td>
+                            <td
+                                style="width: 5%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                            </td>
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (Ф.И.О. полностью)</td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td style="width: 30%; border: 0px solid; text-align: center;"> </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"> </td>
+                            <td colspan="3" style="width: 65%; border: 0px solid; text-align: center;">М.П.</td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td> </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 15%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                                
+                            </td>
+                            <td style="width: 85%; border: 0px solid; text-align: center; vertical-align: bottom;"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="border: 0px solid; text-align: center; vertical-align: bottom;">
+                                <b>Согласие заявителя на обработку персональных данных</b>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 5%; border: 0px solid; text-align: left;">
+                                Я,
+                            </td>
+                            <td style="width: 95%; border-bottom: 1px solid; text-align: center;">
+                                <#if fullName_1??>
+                                    ${fullName_1}
+                                <#elseif surname_1??>
+                                    ${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if>
+                                <#elseif fullName_2??>
+                                    ${fullName_2}
+                                <#elseif surname_2??>
+                                    ${surname_2} ${firstname_2} <#if middlename_2??>${middlename_2}</#if>
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td colspan="2" style="border: 0px solid; text-align: center; font-size: 12;">
+                                (фамилия, имя, отчество)
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td colspan="2" style="border: 0px solid; text-align: left;">
+                                даю согласие в соответствии со статьей 9 Федерального закона от 27 июля
+                                2006 года N 152-ФЗ "О персональных данных" на автоматизированную, а также
+                                без использования средств автоматизации, обработку и использование моих
+                                персональных данных, содержащихся в настоящем заявлении, с целью
+                                организации предоставления государственной услуги.
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td colspan="2" style="border: 0px solid; text-align: left;">
+                                Настоящее заявление действует на период до истечения сроков хранения
+                                соответствующей информации или документов, содержащих указанную информацию,
+                                определяемых в соответствии с законодательством Российской Федерации.
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td colspan="2" style="border: 0px solid; text-align: left;">
+                                На представление информации, доступ к которой ограничен федеральными
+                                законами, в орган, предоставляющий государственную услугу, орган,
+                                предоставляющий муниципальную услугу, либо подведомственную
+                                государственному органу или органу местного самоуправления организацию,
+                                участвующую в предоставлении государственных и муниципальных услуг,
+                                предусмотренных частью 1 статьи 1 Федерального закона от 27 июля 2010 года
+                                N 210-ФЗ "Об организации предоставления государственных и муниципальных
+                                услуг", на основании межведомственных запросов, либо в организацию,
+                                указанную в части 1.1 статьи 16 указанного Федерального закона, согласен.
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td colspan="2" style="border: 0px solid; text-align: left;">
+                                Отзыв заявления осуществляется в соответствии с законодательством
+                                Российской Федерации.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px;">
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;">
+                                ${.vars["StatementDate"]}
+                            </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;">
+
+                            </td>
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;">
+
+                            </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;">
+
+                            </td>
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;">
+                                <#if fullName_1??>
+                                    ${fullName_1}
+                                <#elseif surname_1??>
+                                    ${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if>
+                                <#elseif fullname_2??>
+                                    ${fullname_2}
+                                <#elseif surname_2??>
+                                    ${surname_2} ${firstname_2} <#if middlename_2??>${middlename_2}</#if>
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px;">
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (дата)
+                            </td>
+                            <td
+                                style="width: 5%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                            </td>
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (подпись)
+                            </td>
+                            <td
+                                style="width: 5%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                            </td>
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (расшифровка подписи заявителя (представителя))
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>

@@ -1,0 +1,120 @@
+<table align="center"
+    style="vertical-align: top; width: 95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: left;">
+                <b>${.now?string("dd.MM.yyyy, HH:mm")}</b>
+            </td>
+            <td style="width: 85%; border: 0px solid; text-align: right;">
+                <b>Заявление ${order.getOrderNumber()}</b>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: right;">
+                <img align="top" height="100px" src="images/logo_my-doc.bmp" width="140px" />
+            </td>
+            <td
+                style="width: 85%; border: 0px solid; text-align: right; text-transform: uppercase;">
+                <b>
+                    <#if order.getSubDepartment()?has_content>
+                        ${order.getSubDepartment().getTitle()!''}<#else>
+                            ${order.getDepartment().getTitle()!''}</#if>
+                </b><br /><br />
+                <b>ГОСУДАРСТВЕННОЕ АВТОНОМНОЕ УЧРЕЖДЕНИЕ</b><br />
+                <b>"МНОГОФУНКЦИОНАЛЬНЫЙ ЦЕНТР ПРЕДОСТАВЛЕНИЯ</b><br />
+                <b>ГОСУДАРСТВЕННЫХ И МУНИЦИПАЛЬНЫХ УСЛУГ</b><br />
+                <b>НА ТЕРРИТОРИИ РЕСПУБЛИКИ ТЫВА"</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                СПРАВКА
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                подтверждающая статус многодетной семьи
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Дана гр. <u>${order.requester.lastName!''} ${order.requester.firstName!''}
+                    ${order.requester.patronymic!''}</u>, <u>${order.requester.birthDate?substring(6, 10)}</u> г.р.
+                проживает по адресу: <u>${order.requester.registrationAddress!''}</u>, в том, что его (ее) семья действительно является многодетной.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Сведения о детях:
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center"
+    style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 1px solid; text-align: left;">
+                № п/п
+            </td>
+            <td style="width: 55%; border: 1px solid; text-align: left;">
+                Фамилия, имя, отчество (последнее– при наличии) ребенка
+            </td>
+            <td style="width: 30%; border: 1px solid; text-align: left;">
+                Число, месяц, год рождения ребенка
+            </td>
+        </tr>
+        <#assign clone=form.cloneablePanel_0>
+            <#list 0..clone?size as index>
+                <#if index < clone?size>
+                    <tr>
+                        <td style="width: 15%; border: 1px solid; text-align: left;">
+                            ${index+1}
+                        </td>
+                        <td style="width: 55%; border: 1px solid; text-align: left;">
+                            ${clone[index].textfield_0}
+                        </td>
+                        <td style="width: 30%; border: 1px solid; text-align: left;">
+                            ${clone[index].datefield_0}
+                        </td>
+                    </tr>
+                </#if>
+            </#list>
+    </tbody>
+</table>
+<br />
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Настоящая справка дает право на меры социальной поддержки в соответствии с Законом Республики Тыва от 29 декабря 2004 г. № 1153 ВХ- I «О государственной социальной помощи отдельным категориям граждан».<br />
+                Справка действительна до __._____ 20__ г. при предъявлении оригиналов свидетельства о рождении детей.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Оператор ГАУ «МФЦ РТ» _____________________/ ___________________
+            </td>
+        </tr>
+    </tbody>
+</table>

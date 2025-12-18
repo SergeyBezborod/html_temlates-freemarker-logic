@@ -1,0 +1,149 @@
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>Уведомление об отказе в приеме заявления о включении избирателя, <br>
+                    участника референдума в список избирателей, участников референдума <br> по месту нахождения на
+                    выборах,
+                    заявления об аннулировании <br> включения избирателя, участника референдума в список избирателей,
+                    <br>
+                    участников референдума по месту нахождения
+                </b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: justify;">
+                Настоящее уведомление выдано гражданину
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: center;">
+                ${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: center;">
+                ${order.requester.document.documentType.identityDocumentName!''}
+                    ${order.requester.document.series!''} ${order.requester.document.number!''}
+                    ${order.requester.document.authority!''} ${order.requester.document.dateOfIssue!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: center;">
+                ${order.requester.registrationAddress!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: center; vertical-align: top;">
+                (ФИО, паспортные данные, место регистрации)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: justify;">
+                о том, что ему (ей) отказано в приеме заявления о включении в список
+                избирателей (в список участников референдума) / заявления об аннулировании включения избирателя в список
+                избирателей (в список участников референдума) на выборах (референдуме)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: center;"></td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: center; vertical-align: top;">
+                (наименование избирательной кампании (кампании референдума))
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: borrom;">
+                по месту нахождения:
+            </td>
+            <td style="width: 75%; border-bottom: 1px solid; text-align: center; vertical-align: borrom;">
+                УИК №: ${form.textfield_6}, по адресу: ${form.KLADR_0FullAddr!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: borrom;"></td>
+            <td style="width: 75%; border: 0px solid; text-align: center; vertical-align: top;">
+                (указывается адрес местонахождения, номер избирательного участка)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: borrom;">
+                по следующему основанию
+            </td>
+            <td style="width: 75%; border-bottom: 1px solid; text-align: center; vertical-align: borrom;">
+                УИК №: ${form.textfield_6}, по адресу: ${form.KLADR_0FullAddr!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: borrom;"></td>
+            <td style="width: 75%; border: 0px solid; text-align: center; vertical-align: top;">
+                (указывается основание, предусмотренное Соглашением)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 20%; border: 0px solid; text-align: left; vertical-align: borrom;">
+                Дата: «<u>${currentDate?string("dd")}</u>» <u>${currentDate?string("MM")}</u> ${currentDate?string("yyyy")} г.
+            </td>
+            <td style="width: 80%; border: 0px solid; text-align: center; vertical-align: borrom;"></td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border: 0px solid; text-align: left; vertical-align: borrom;"></td>
+            <td style="width: 80%; border: 0px solid; text-align: center; vertical-align: top;"></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 60%; border: 0px solid; text-align: left; vertical-align: borrom;">
+                Наименование должности уполномоченного работника МФЦ
+            </td>
+            <td style="width: 40%; border-bottom: 1px solid; text-align: center; vertical-align: borrom;">${order.getUser().getPosition()}</td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 50%; border-bottom: 1px solid; text-align: center; vertical-align: borrom;">
+            </td>
+            <td style="width: 50%; border-bottom: 1px solid; text-align: center; vertical-align: borrom;"></td>
+        </tr>
+        <tr>
+            <td style="width: 50%; border: 0px solid; text-align: center; vertical-align: borrom;">(подпись, печать (штамп)) МП</td>
+            <td style="width: 50%; border: 0px solid; text-align: center; vertical-align: borrom;">(расшифровка подписи)</td>
+        </tr>
+    </tbody>
+</table>

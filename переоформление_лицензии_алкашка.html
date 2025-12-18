@@ -1,0 +1,778 @@
+<table align="right" style="width:50%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: right; vertical-align: bottom;">
+                Руководителю Службы<br />
+                по лицензированию и надзору отдельных<br />
+                видов деятельности Республики Тыва<br />
+                Э.Ю. Намдан
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>ЗАЯВЛЕНИЕ</b><br />
+                <b>о переоформлении лицензии на розничную продажу алкогольной продукции</b><br />
+                <#if form.combobox_1=="Розничная продажа в сфере общественного питания">
+                    <b>при оказании услуг общественного питания</b>
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Заявитель
+            </td>
+            <td
+                style="width: 90%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].NameUl?has_content>
+                    ${form.additionalRequesters[0].NameUl!''}, ${form.additionalRequesters[0].IncorporationFormUl!''},
+                    ${form.additionalRequesters[0].ShortNameUl!''}
+                <#elseif form.additionalRequesters[0].PersonLastNameIp?has_content>
+                    ${form.additionalRequesters[0].PersonLastNameIp}, ${form.additionalRequesters[0].PersonNameIp},
+                    ${form.additionalRequesters[0].PersonMiddleNameIp}
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;"></td>
+            <td style="width: 90%; border: 0px solid; text-align: left; vertical-align: top; font-size: 12px;">
+                (наименование и организационно-правовая форма юридического лица, сокращенное наименование)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Свидетельство о государственной регистрации:
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ИНН
+            </td>
+            <td
+                style="width: 90%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].InnUl?has_content>
+                    ${form.additionalRequesters[0].InnUl!''}
+                    <#elseif form.additionalRequesters[0].InnIp?has_content>
+                        ${form.additionalRequesters[0].InnIp}
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                КПП
+            </td>
+            <td
+                style="width: 90%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].KppUl?has_content>
+                    ${form.additionalRequesters[0].KppUl!''}
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].OgrnUl?has_content>
+                    ОГРН
+                    <#elseif form.additionalRequesters[0].OgrnIp?has_content>
+                        ОГРНИП
+                </#if>
+            </td>
+            <td
+                style="width: 90%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].OgrnUl?has_content>
+                    ${form.additionalRequesters[0].OgrnUl!''}
+                    <#elseif form.additionalRequesters[0].OgrnIp?has_content>
+                        ${form.additionalRequesters[0].OgrnIp}
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+
+<#if form.combobox_0=="Выдача лицензии">
+    <#if form.combobox_1=="Розничная продажа в сфере общественного питания">
+        <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+            <tbody>
+                <tr>
+                    <td colspan="2"
+                        style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        Уведомление о начале осуществления предпринимательской деятельности (в Управлении
+                        Роспотребнадзора
+                    </td>
+                </tr>
+                <tr>
+                    <td
+                        style="width: 55%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        Республике Тыва) при оказании услуг общественного питания
+                    </td>
+                    <td
+                        style="width: 45%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"
+                        style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <br />
+    </#if>
+</#if>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 30%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Состоит на налоговом учёте в
+            </td>
+            <td style="width: 70%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_1}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Р/сч
+            </td>
+            <td style="width: 45%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_2}
+            </td>
+            <td style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                в отделении
+            </td>
+            <td style="width: 35%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_3}
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;"></td>
+        </tr>
+        <tr>
+            <td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Кор.сч
+            </td>
+            <td colspan="3" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_4}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 45%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Место нахождения юридического лица (юр. адрес):
+            </td>
+            <td
+                style="width: 55%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2"
+                style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].legalAddress?has_content>
+                    ${form.additionalRequesters[0].legalAddress!''}
+                    <#elseif form.additionalRequesters[0].registrationAddress?has_content>
+                        ${form.additionalRequesters[0].registrationAddress}
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 50%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Контактный телефон/факс организации
+            </td>
+            <td
+                style="width: 50%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].PhoneNumberUl?has_content>
+                    ${form.additionalRequesters[0].PhoneNumberUl!''} / ${form.additionalRequesters[0].FaxNumberUl!''}
+                    <#elseif form.additionalRequesters[0].mobilePhone?has_content>
+                        ${form.additionalRequesters[0].mobilePhone}
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 20%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Ф.И.О. руководителя
+            </td>
+            <td
+                style="width: 80%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].LastNameUl?has_content>
+                    ${form.additionalRequesters[0].LastNameUl!''} ${form.additionalRequesters[0].FirstNameUl!''}
+                    ${form.additionalRequesters[0].MiddleNameUl!''}
+                    <#elseif form.additionalRequesters[0].PersonLastNameIp?has_content>
+                        ${form.additionalRequesters[0].PersonLastNameIp} ${form.additionalRequesters[0].PersonNameIp}
+                        ${form.additionalRequesters[0].PersonMiddleNameIp}
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Телефон
+            </td>
+            <td
+                style="width: 40%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].MobilePhoneNumberUl?has_content>
+                    ${form.additionalRequesters[0].MobilePhoneNumberUl}
+                    <#elseif form.additionalRequesters[0].mobilePhone?has_content>
+                        ${form.additionalRequesters[0].mobilePhone}
+                </#if>
+            </td>
+            <td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Факс
+            </td>
+            <td
+                style="width: 40%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].FaxNumberUl?has_content>
+                    ${form.additionalRequesters[0].FaxNumberUl!''}
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Моб. телефон
+            </td>
+            <td colspan="3"
+                style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].PhoneNumberUl?has_content>
+                    ${form.additionalRequesters[0].PhoneNumberUl!''}
+                    <#elseif form.additionalRequesters[0].mobilePhone?has_content>
+                        ${form.additionalRequesters[0].mobilePhone}
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Адрес электронной почты:
+            </td>
+            <td
+                style="width: 80%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].EmailUl?has_content>
+                    ${form.additionalRequesters[0].EmailUl!''}
+                    <#elseif form.additionalRequesters[0].email?has_content>
+                        ${form.additionalRequesters[0].email}
+                </#if>
+            </td>
+        </tr>
+        <tr></tr>
+        <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;"></td>
+        <td style="width: 75%; border: 0px solid; text-align: left; vertical-align: top; font-size: 12px;">
+            (по которому лицензирующий орган осуществляет переписку, направление решений, извещений, уведомлений)
+        </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <#if form.combobox_1=="Розничная продажа в сфере общественного питания">
+                <td style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                    <b>Прошу переоформить лицензию на розничную продажу алкогольной продукции при оказании услуг
+                        общественного питания</b>
+                </td>
+            <#elseif form.combobox_1=="Розничная продажа">
+                <td style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                    <b>Прошу переоформить лицензию на розничную продажу алкогольной продукции</b>
+                </td>
+            </#if>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Серия
+            </td>
+            <td style="width: 15%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_9}
+            </td>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                №
+            </td>
+            <td style="width: 20%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_10}
+            </td>
+            <td style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                регистрационный номер №
+            </td>
+            <td style="width: 20%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_11}
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                выдана
+            </td>
+            <td style="width: 15%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${form.datefield_0}
+            </td>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                на срок
+            </td>
+            <td style="width: 20%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${form.textfield_12}
+            </td>
+            <td colspan="2" style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                лет.
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                В связи с
+            </td>
+            <td colspan="5" style="width: 15%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${form.combobox_3}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<#if form.combobox_1=="Розничная продажа в сфере общественного питания">
+    <#list form.cloneablePanel_0 as item>
+        <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+            <tbody>
+                <tr>
+                    <td colspan="2"
+                        style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        <b>На следующий территориально обособленный объект:</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"
+                        style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;">
+                        (в случае нескольких территориально обособленных объектов заполняется приложение)
+                    </td>
+                </tr>
+                <tr>
+                    <td
+                        style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        Наименование объекта
+                    </td>
+                    <td
+                        style="width: 75%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        ${item.textfield_2}, ${item.textfield_1}
+                    </td>
+                </tr>
+                <tr>
+                    <td
+                        style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;">
+                    </td>
+                    <td
+                        style="width: 75%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;">
+                        (указывается вид и наименование торговых объектов, полные адреса места
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"
+                        style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"
+                        style="border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12px;">
+                        осуществления деятельности, принадлежности торговых объектов (аренда, собственность и т.д,)
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+            <tbody>
+                <tr>
+                    <td
+                        style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        Общая площадь
+                    </td>
+                    <td
+                        style="width: 15%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                        ${item.textfield_3}
+                    </td>
+                    <td
+                        style="width: 40%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                        , площадь торгового помещения
+                    </td>
+                    <td
+                        style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                        ${item.textfield_4}
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2"
+                        style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        площадь складских помещений
+                    </td>
+                    <td
+                        style="width: 40%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                        ${item.textfield_5}
+                    </td>
+                    <td
+                        style="width: 30%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        .
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="3"
+                        style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        Принадлежность торговой площади (собственная, арендованная)
+                    </td>
+                    <td
+                        style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                        ${item.combobox_2}
+                    </td>
+                </tr>
+                <tr>
+                    <td
+                        style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        Адрес объекта:
+                    </td>
+                    <td colspan="3"
+                        style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                        ${item.KLADR_0FullAddr}
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="3"
+                        style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        Значения координат стационарного объекта общественного питания
+                    </td>
+                    <td
+                        style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                        ${item.textfield_6}
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </#list>
+    <#elseif form.combobox_1=="Розничная продажа">
+        <#list form.cloneablePanel_0 as item>
+            <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                <tbody>
+                    <tr>
+                        <td colspan="2"
+                            style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            <b>На следующий территориально обособленный объект:</b>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"
+                            style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;">
+                            (в случае нескольких территориально обособленных объектов заполняется приложение)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td
+                            style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            Наименование объекта
+                        </td>
+                        <td
+                            style="width: 75%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            ${item.textfield_2}, ${item.textfield_1}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td
+                            style="width: 25%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;">
+                        </td>
+                        <td
+                            style="width: 75%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;">
+                            (указывается вид и наименование торговых объектов, полные адреса места
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"
+                            style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"
+                            style="border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12px;">
+                            осуществления деятельности, принадлежности торговых объектов (аренда, собственность и т.д,)
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                <tbody>
+                    <tr>
+                        <td colspan="2"
+                            style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            Кадастровый номер объекта
+                        </td>
+                        <td colspan="2"
+                            style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            ${item.textfield_7}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td
+                            style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            Общая площадь
+                        </td>
+                        <td
+                            style="width: 15%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            ${item.textfield_3}
+                        </td>
+                        <td
+                            style="width: 40%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            , площадь торгового помещения
+                        </td>
+                        <td
+                            style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            ${item.textfield_4}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2"
+                            style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            площадь складских помещений
+                        </td>
+                        <td
+                            style="width: 40%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            ${item.textfield_5}
+                        </td>
+                        <td
+                            style="width: 30%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            .
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"
+                            style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            Принадлежность торговой площади (собственная, арендованная)
+                        </td>
+                        <td
+                            style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            ${item.combobox_2}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"
+                            style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            Присвоенный налоговым органом КПП стационарному торговому объекту
+                        </td>
+                        <td
+                            style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            ${item.textfield_8}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="4"
+                            style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td
+                            style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            Адрес объекта:
+                        </td>
+                        <td colspan="3"
+                            style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            ${item.KLADR_0FullAddr}
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"
+                            style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                            Значения координат стационарного объекта общественного питания
+                        </td>
+                        <td
+                            style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                            ${item.textfield_6}
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </#list>
+</#if>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                С лицензионными требованиями и условиями, установленными законодательными и иными нормативными правовыми
+                актами Российской Федерации и Республики Тыва, соблюдение которых обязательно при осуществлении
+                указанного
+                вида деятельности, знаком, обязуюсь их выполнять.<br />
+                С положениями статьи 15.13 Кодекса Российской Федерации об административных правонарушениях ознакомлен.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Всю корреспонденцию, в том числе по декларированию объемов розничных продаж алкогольной продукции, прошу
+                высылать на адрес электронной почты <u>
+                    <#if form.additionalRequesters[0].EmailUl?has_content>${form.additionalRequesters[0].EmailUl!''}
+                        <#elseif form.additionalRequesters[0].email?has_content>${form.additionalRequesters[0].email}
+                    </#if>
+                </u>. Направление корреспонденции на
+                указанный адрес электронной почты прошу считать надлежащим извещением организации
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td
+                style="width: 35%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+
+            </td>
+            <td style="width: 30%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+
+            </td>
+            <td
+                style="width: 35%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 35%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                (подпись)
+            </td>
+            <td style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                М.П. (при наличии)
+            </td>
+            <td style="width: 35%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                (расшифровка подписи)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 20%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Руководитель
+            </td>
+            <td style="width: 80%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].PositionUl?has_content>
+                    ${form.additionalRequesters[0].NameUl!''}, ${form.additionalRequesters[0].PositionUl!''} 
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12px;"></td>
+            <td style="width: 80%; border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12px;">
+                (наименование организации, должность)
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                <#if form.additionalRequesters[0].LastNameUl?has_content>
+                    ${form.additionalRequesters[0].LastNameUl!''} ${form.additionalRequesters[0].FirstNameUl!''} ${form.additionalRequesters[0].MiddleNameUl!''}
+                <#elseif form.additionalRequesters[0].PersonLastNameIp?has_content>
+                    ${form.additionalRequesters[0].PersonLastNameIp} ${form.additionalRequesters[0].PersonNameIp} ${form.additionalRequesters[0].PersonMiddleNameIp}
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: center; vertical-align: bottom; font-size: 12px;">
+                (Ф.И.О)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 35%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+
+            </td>
+            <td style="width: 30%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+
+            </td>
+            <td style="width: 35%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${cDate?string("dd.MM.yyyy")}
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 35%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                (подпись)
+            </td>
+            <td style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+            </td>
+            <td style="width: 35%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                (дата подачи заявления)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="5" style="border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                В случае сдачи по доверенности:
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Представитель
+            </td>
+            <td colspan="4" style="width: 85%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ${form.additionalRequesters[0].declarant_representative_lastName!''} ${form.additionalRequesters[0].declarant_representative_firstName!""} ${form.additionalRequesters[0].declarant_representative_patronymic!""}
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Доверенность №
+            </td>
+            <td style="width: 20%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ${form.additionalRequesters[0].declarant_representative_warrant_number!''} 
+            </td>
+            <td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                от
+            </td>
+            <td style="width: 20%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                ${form.additionalRequesters[0].declarant_representative_warrant_date!''}
+            </td>
+            <td style="width: 35%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 14px;">
+                .
+            </td>
+        </tr>
+    </tbody>
+</table>

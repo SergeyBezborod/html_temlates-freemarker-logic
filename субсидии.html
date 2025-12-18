@@ -1,0 +1,206 @@
+<table align="right" style="width:50%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td style="border-bottom: 0px solid; text-align: center;">${order.getDepartment().getTitle()!''}</td>
+		</tr>
+        <tr>
+			<td style="border-bottom: 0px solid; text-align: center;">__________ ДСП Мэрии г. Кызыла _________</td>
+		</tr>
+	</tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>ЗАЯВЛЕНИЕ № <u>${order.getOrderNumber()}</u> от <u>${cDate?string("dd.MM.yyyy")}</u></b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td style="border: 0px solid; text-align: justify; vertical-align: bottom;">
+                Я, <u>${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}</u>, прошу предоставить мне и членам моей семьи, проживающим в настоящее время по адресу: <u>${form.KLADR_0FullAddr!''}</u> в жилом помещении общей площадью <u>${form.textfield_0}</u>, л/счет <u>${form.textfield_1}</u> субсидию на оплату жилого помещения и коммунальных услуг.
+            </td>
+		</tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+			<td style="width:35%; border: 0px solid; text-align: justify; vertical-align: bottom;">
+                Реквизиты для перечисления субсидий:
+            </td>
+            <td style="width:65%; border: 0px solid; text-align: justify; vertical-align: bottom;">
+                ${form.textfield_2}, ${form.textfield_8}
+            </td>
+		</tr>
+        <tr >
+            <td style="border: 0px solid; text-align: justify; vertical-align: top;"></td>
+			<td style="border-top: 1px solid; text-align: justify; vertical-align: top;">
+                (наименование и № отделения банка, отделение почтовой связи)
+            </td>
+		</tr>
+        <tr >
+			<td colspan="2" style="border: 0px solid; text-align: justify; vertical-align: bottom;">
+                на текущий (персонифицированный счет), на счет пластиковой карты <u>${form.textfield_3}</u>.
+            </td>
+		</tr>
+        <tr >
+			<td colspan="2" style="border: 0px solid; text-align: justify; vertical-align: bottom;">
+                Контактный телефон <u>${order.requester.mobilePhone!''}</u>. Наличие льгот: <u>${form.combobox_0}</u>.
+            </td>
+		</tr>
+    </tbody>
+</table>
+<br />
+<#assign clone=form.cloneablePanel_0>
+<table align="center" cellspacing="0" style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td colspan="7">Состав семьи:</td>
+		</tr>
+        <tr>
+            <td colspan="2" style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>№</b>
+            </td>
+            <td colspan="2" style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>ФИО</b>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>Родственные отношения</b>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>Дата рождения</b>
+            </td>
+		</tr>
+        <#list 0..clone?size-1 as index>
+            <#if index < clone?size>
+                <tr>
+                    <td colspan="2" style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${index+1}
+                    </td>
+                    <td colspan="2" style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${clone[index].textfield_5} ${clone[index].textfield_6} ${clone[index].textfield_7}
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${clone[index].textfield_4}
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${clone[index].datefield_0}
+                    </td>
+                </tr>
+            </#if>
+        </#list>
+	</tbody>
+</table>
+<br />
+<table align="center" cellspacing="0" style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+        <tr>
+			<td colspan="9" style="border: 0px solid; text-align: left; vertical-align: bottom;">Доходы:</td>
+		</tr>
+		<tr>
+			<td style="border: 1px solid; text-align: center; vertical-align: center;">&nbsp;</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>I</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>II</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>III</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>IV</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>V</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>VI</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>Средний</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;"><b>Совокупный доход</b></td>
+		</tr>
+        <tr>
+			<td style="border: 1px solid; text-align: center; vertical-align: center;"><b>1(заявитель)</b></td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">${form.textfield_14}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">${form.textfield_13}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">${form.textfield_12}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">${form.textfield_11}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">${form.textfield_10}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">${form.textfield_9}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <#if form.textfield_14?has_content && form.textfield_13?has_content && form.textfield_12?has_content && form.textfield_11?has_content && form.textfield_10?has_content && form.textfield_9?has_content>
+                    <#if form.textfield_14?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_13?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_12?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_11?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_10?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_9?matches('^[0-9]*[.,]?[0-9]+$')>             
+                        ${(form.textfield_14?number + form.textfield_13?number + form.textfield_12?number + form.textfield_11?number + form.textfield_10?number + form.textfield_9?number)/6}
+                    <#else> Не возможно посчитать. Введено невалидное значение
+                    </#if>
+                </#if>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <#if form.textfield_14?has_content && form.textfield_13?has_content && form.textfield_12?has_content && form.textfield_11?has_content && form.textfield_10?has_content && form.textfield_9?has_content>
+                    <#if form.textfield_14?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_13?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_12?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_11?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_10?matches('^[0-9]*[.,]?[0-9]+$') && form.textfield_9?matches('^[0-9]*[.,]?[0-9]+$')>    
+                        ${form.textfield_14?number + form.textfield_13?number + form.textfield_12?number + form.textfield_11?number + form.textfield_10?number + form.textfield_9?number}
+                    <#else> Не возможно посчитать. Введено невалидное значение
+                    </#if>
+                </#if>
+            </td>
+		</tr>
+        <#list 0..clone?size-1 as index1>
+            <#if index1 < clone?size>
+                <tr>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">${index1+2} (${clone[index1].textfield_5} ${clone[index1].textfield_6} ${clone[index1].textfield_7})</td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">${clone[index1].textfield_20}</td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">${clone[index1].textfield_19}</td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">${clone[index1].textfield_18}</td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">${clone[index1].textfield_17}</td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">${clone[index1].textfield_16}</td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">${clone[index1].textfield_15}</td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        <#if clone[index1].textfield_20?has_content && clone[index1].textfield_19?has_content && clone[index1].textfield_18?has_content && clone[index1].textfield_17?has_content && clone[index1].textfield_16?has_content && clone[index1].textfield_15?has_content>
+                            <#if clone[index1].textfield_20?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_19?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_18?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_17?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_16?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_15?matches('^[0-9]*[.,]?[0-9]+$')>
+                                ${(clone[index1].textfield_20?number + clone[index1].textfield_19?number + clone[index1].textfield_18?number + clone[index1].textfield_17?number + clone[index1].textfield_16?number + clone[index1].textfield_15?number)/6}
+                            <#else> Не возможно посчитать. Введено невалидное значение
+                            </#if>
+                        </#if> 
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        <#if clone[index1].textfield_20?has_content && clone[index1].textfield_19?has_content && clone[index1].textfield_18?has_content && clone[index1].textfield_17?has_content && clone[index1].textfield_16?has_content && clone[index1].textfield_15?has_content>
+                            <#if clone[index1].textfield_20?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_19?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_18?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_17?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_16?matches('^[0-9]*[.,]?[0-9]+$') && clone[index1].textfield_15?matches('^[0-9]*[.,]?[0-9]+$')>    
+                                ${clone[index1].textfield_20?number + clone[index1].textfield_19?number + clone[index1].textfield_18?number + clone[index1].textfield_17?number + clone[index1].textfield_16?number + clone[index1].textfield_15?number}
+                            <#else> Не возможно посчитать. Введено невалидное значение
+                            </#if>
+                        </#if>
+                    </td>
+                </tr>
+            </#if>
+        </#list>
+	</tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: justify; vertical-align: bottom;">
+                <b>Я информирован(а), что в случае неоплаты текущих платежей за жилое помещение и коммунальные услуги в течение 2 месяцев, перечисление субсидии приостанавливается.</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">${cDate?string("dd.MM.yyyy")}</td>
+			<td></td>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+		</tr>
+		<tr>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(дата)</td>
+			<td></td>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(подпись)</td>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(ФИО)</td>
+		</tr>
+	</tbody>
+</table>

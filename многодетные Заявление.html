@@ -1,0 +1,227 @@
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">ЗАЯВЛЕНИЕ</td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">на получение (продление
+                действия, замену) </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                справки, подтверждающей статус многодетной семьи
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: justify;">
+                Я, <u>${order.requester.lastName!''} ${order.requester.firstName!''}
+                    ${order.requester.patronymic!''}</u>, <u>${order.requester.birthDate?substring(6, 10)}</u> г.р.,<br />
+                адрес регистрации (места жительства или пребывания):<br /> <u>${order.requester.registrationAddress!''}</u>,<br />
+                телефон: <u>${order.requester.mobilePhone!''}</u>,<br /> СНИЛС: <u>${order.requester.snils}</u>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td rowspan="3" style="width: 20%; border: 1px solid; text-align: left;">
+                Документы, удостоверяющие личность
+            </td>
+            <td style="width: 20%; border: 1px solid; text-align: left;">
+                Серия
+            </td>
+            <td style="width: 20%; border: 1px solid; text-align: left;">
+                ${order.requester.document.series!''}
+            </td>
+            <td style="width: 20%; border: 1px solid; text-align: left;">
+                Номер
+            </td>
+            <td style="width: 20%; border: 1px solid; text-align: left;">
+                ${order.requester.document.number!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border: 1px solid; text-align: left;">
+                Кем выдан
+            </td>
+            <td colspan="3" style="width: 60%; border: 1px solid; text-align: left;">
+                ${order.requester.document.authority!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border: 1px solid; text-align: left;">
+                Дата выдачи
+            </td>
+            <td colspan="3" style="width: 60%; border: 1px solid; text-align: left;">
+                ${order.requester.document.dateOfIssue!''}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: justify;">
+                Прошу выдать/продлить действие/заменить (нужное подчеркнуть) справку, подтверждающую статус многодетной
+                семьи
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 1px solid; text-align: left;">
+                № п/п
+            </td>
+            <td style="width: 55%; border: 1px solid; text-align: left;">
+                Фамилия, имя, отчество (последнее– при наличии) ребенка
+            </td>
+            <td style="width: 30%; border: 1px solid; text-align: left;">
+                Число, месяц, год рождения ребенка
+            </td>
+        </tr>
+        <#assign clone=form.cloneablePanel_0>
+            <#list 0..clone?size as index>
+                <#if index < clone?size>
+                    <tr>
+                        <td style="width: 15%; border: 1px solid; text-align: left;">
+                            ${index+1}
+                        </td>
+                        <td style="width: 55%; border: 1px solid; text-align: left;">
+                            ${clone[index].textfield_0}
+                        </td>
+                        <td style="width: 30%; border: 1px solid; text-align: left;">
+                            ${clone[index].datefield_0}
+                        </td>
+                    </tr>
+                </#if>
+            </#list>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: justify;">
+                Достоверность предоставляемых мною сведений подтверждаю.<br />
+                Обязуюсь уведомить учреждение не позднее чем в месячный срок со дня наступления обстоятельств, влияющих
+                на прекращение статуса многодетной семьи:<br />
+                - о прекращении обучения ребенком по очной форме обучения в профессиональной образовательной организации
+                или образовательной организации высшего образования,<br />
+                - об изменения места жительства или места пребывания,<br />
+                - об изменении сведений, указанных в пункте 17 Положения о присвоении (продлении) статуса многодетной
+                семьи и выдаче справки, подтверждающей статус многодетной семьи.<br /><br />
+                Заявление оформлено представителем:
+                <#if form.additionalRequesters[0].declarant_representative_lastName?has_content>
+                    <u>${form.additionalRequesters[0].declarant_representative_lastName!''}
+                        ${form.additionalRequesters[0].declarant_representative_firstName!""}
+                        ${form.additionalRequesters[0].declarant_representative_patronymic!""}</u>, действующим на основании
+                    <u>${form.additionalRequesters[0].declarant_representative_warrant_name!''}</u>, №
+                    <u>${form.additionalRequesters[0].declarant_representative_warrant_number!''}</u> от
+                    <u>${form.additionalRequesters[0].declarant_representative_warrant_date!''}</u><br />
+                    Паспорт серия <u>${form.additionalRequesters[0].declarant_representative_documentSeries!''}</u>, номер
+                    <u>${form.additionalRequesters[0].declarant_representative_documentNumber!''}</u>, выдан
+                    <u>${form.additionalRequesters[0].declarant_representative_documentAuthority!''}</u>, дата выдачи
+                    <u>${form.additionalRequesters[0].declarant_representative_dateOfIssue!''}</u><br />
+                    Место регистрации: <u>${form.additionalRequesters[0].declarant_representative_registrationAddress!""}</u>
+                <#else>
+                        ____________, действующим на основании _________, № ____, от __________<br />
+                        Паспорт серия _______, номер ________, выдан ___________, дата выдачи _____________.<br />
+                        Место регистрации: _______________________________________________.
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                Специалист МФЦ по РТ:<br />
+                ___________/____________________<br />
+                (подпись/расшифровка)<br />
+                <u>${cDate?string("dd.MM.yyyy")}</u><br />
+                (дата)
+            </td>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                Заявитель:<br />
+                ___________/____________________<br />
+                (подпись/расшифровка)<br />
+                <u>${cDate?string("dd.MM.yyyy")}</u><br />
+                (дата)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%;  font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-top: 1px solid; text-align: left; vertical-align: bottom;">
+                (линия отреза)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>РАСПИСКА-УВЕДОМЛЕНИЕ</b>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: justify;">
+                Документы для получения справки подтверждающей, что семья является многодетной
+                <u>${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}</u>
+                приняты <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; border: 1px; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="2" style="border: 1px solid; text-align: left; vertical-align: bottom;">
+                Регистрационный номер заявления: <u>${order.getOrderNumber()}</u>
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid; text-align: left; vertical-align: bottom;">
+                Дата приёма заявления: <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+            <td style="border: 1px solid; text-align: left; vertical-align: bottom;">
+                Подпись специалиста _____________
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 1px solid; text-align: left; vertical-align: bottom;">
+                Контактный телефон: <u>${order.getMfc().getPhoneNumber()!""}</u>
+            </td>
+        </tr>
+    </tbody>
+</table>

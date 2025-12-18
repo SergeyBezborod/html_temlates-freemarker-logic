@@ -1,0 +1,290 @@
+<table align="right" style="width: 50%; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: left; vertical-align: bottom;">
+                Начальнику департамента архитектуры, градостроительства и земельных отношений мэрии г. Кызыла
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: left; vertical-align: bottom;">
+                от
+            </td>
+            <td style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].declarant_representative_lastName?has_content>
+                    ${form.additionalRequesters[0].declarant_representative_lastName!''}
+                    ${form.additionalRequesters[0].declarant_representative_firstName!''}
+                    ${form.additionalRequesters[0].declarant_representative_patronymic!''}
+                    <#elseif form.additionalRequesters[0].NameUl?has_content>
+                        ${form.additionalRequesters[0].LastNameUl!''} ${form.additionalRequesters[0].FirstNameUl!''}
+                        ${form.additionalRequesters[0].MiddleNameUl!''}
+                        <#else>
+                            ${order.requester.lastName!''} ${order.requester.firstName!''}
+                            ${order.requester.patronymic!''}
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top; font-size: 10px;">
+                (ФИО заявителя, начальника или представителя по доверенности)
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].declarantRepresentativeDocumentTypeText?has_content>
+                    ${form.additionalRequesters[0].declarantRepresentativeDocumentTypeText}
+                    ${form.additionalRequesters[0].declarant_representative_documentSeries!''}
+                    ${form.additionalRequesters[0].declarant_representative_documentNumber!''}
+                    ${form.additionalRequesters[0].declarant_representative_documentAuthority!''}
+                    ${form.additionalRequesters[0].declarant_representative_dateOfIssue!''}<#else>
+                        ${order.requester.document.documentType.identityDocumentName!''}
+                        ${order.requester.document.series!''}
+                        ${order.requester.document.number!''} ${order.requester.document.authority!''}
+                        ${order.requester.document.dateOfIssue!''}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top; font-size: 10px;">
+                (реквизиты документа удостоверяющего личность)
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                ${form.additionalRequesters[0].NameUl!''} ${form.additionalRequesters[0].InnUl!''}
+                ${form.additionalRequesters[0].OgrnUl!''}
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top; font-size: 10px;">
+                (наименование организации, ИНН, ОГРН)
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].declarant_representative_registrationAddress?has_content>
+                    ${form.additionalRequesters[0].declarant_representative_registrationAddress!""}<#else>
+                        ${order.requester.registrationAddress!''}${form.additionalRequesters[0].legalAddress!''}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top; font-size: 10px;">
+                (адрес места жительства (для гражданина) или сведения о местонахождении организации)
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: left; vertical-align: bottom;">
+                Почтовый адрес:
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].declarant_representative_residenceAddress?has_content>
+                    ${form.additionalRequesters[0].declarant_representative_residenceAddress!""}<#else>
+                        ${order.requester.residenceAddress!''}${form.additionalRequesters[0].mailingAddress!''}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: left; vertical-align: bottom;">
+                Адрес электронной почты:
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].declarant_representative_email?has_content>
+                    ${form.additionalRequesters[0].declarant_representative_email!""}<#else>
+                        ${order.requester.email!''}${form.additionalRequesters[0].EmailUl!''}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px solid; text-align: left; vertical-align: bottom;">
+                Номер контактного телефона:
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].declarant_representative_mobilePhone?has_content>
+                    ${form.additionalRequesters[0].declarant_representative_mobilePhone!""}
+                    <#elseif order.requester.mobilePhone?has_content>
+                        ${order.requester.mobilePhone!''}
+                        <#else>
+                            ${form.additionalRequesters[0].MobilePhoneNumberUl}
+                </#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<br />
+<table align="center" style="width:55%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                ЗАЯВЛЕНИЕ
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                о предоставлении земельного участка находящегося в муниципальной собственности, в постоянное
+                (бессрочное) пользование
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size: 14px; font-family: times new roman, times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: justify; vertical-align: bottom;">
+                В соответствии со <u>ст. 39.9 Земельного кодекса Российской Федерации</u>, прошу предоставить земельный
+                участок с кадастровым номером <u>${form.textfield_0}</u> в постоянное (бессрочное) пользование в целях
+                <u>${form.textfield_1}</u>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: justify; vertical-align: bottom;">
+                Реквизиты решения о предварительном согласовании предоставления земельного участка:
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                <#if form.checkbox_0=='on'>${form.textarea_0}, от ${form.datefield_0}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: center; vertical-align: top; font-size: 10px;">
+                (указывается в случае, если испрашиваемый земельный участок образовывался или его границы уточнялись на
+                основании данного решения)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<br />
+<table align="center"
+    style="width:95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="5" style="border: 0px solid; text-align: left; vertical-align: bottom;">
+                Сообщаю сведения об объектах недвижимости, расположенных на земельном участке:
+            </td>
+        </tr>
+        <tr>
+            <td style=" width: 5%; border: 1px solid; text-align: center; vertical-align: middle;">
+                № п/п
+            </td>
+            <td style=" width: 30%; border: 1px solid; text-align: center; vertical-align: middle;">
+                Наименование, адресный ориентир
+            </td>
+            <td style=" width: 25%; border: 1px solid; text-align: center; vertical-align: middle;">
+                Кадастровый (инвентарный, условный) номер объекта
+            </td>
+            <td style=" width: 15%; border: 1px solid; text-align: center; vertical-align: middle;">
+                Собственник(и)
+            </td>
+            <td style=" width: 25%; border: 1px solid; text-align: center; vertical-align: middle;">
+                Распределение долей в праве собственности на объект недвижимости
+            </td>
+        </tr>
+        <#assign clone=form.cloneablePanel_0>
+            <#list 0..clone?size-1 as index>
+                <tr>
+                    <#if index < clone?size>
+                        <td style=" width: 5%; border: 1px solid; text-align: center; vertical-align: middle;">
+                            ${index+1}
+                        </td>
+                        <td style=" width: 30%; border: 1px solid; text-align: center; vertical-align: middle;">
+                            ${clone[index].textfield_2}, ${clone[index].textarea_1}
+                        </td>
+                        <td style=" width: 25%; border: 1px solid; text-align: center; vertical-align: middle;">
+                            ${clone[index].textfield_3}
+                        </td>
+                        <td style=" width: 15%; border: 1px solid; text-align: center; vertical-align: middle;">
+                            ${clone[index].textarea_2}<br />
+                        </td>
+                        <td style=" width: 25%; border: 1px solid; text-align: center; vertical-align: middle;">
+                            ${clone[index].textarea_3}<br />
+                        </td>
+                    </#if>
+                </tr>
+            </#list>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tr>
+        <td colspan="3" style="border: 0px solid; text-align: left; vertical-align: bottom;">Способо получения документов:</td>
+    </tr>
+    <tr>
+        <td style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+            <#if form.checkbox_3?has_content && form.checkbox_3 == 'on'>X<#else></#if>
+        </td>
+        <td style="width: 30%; border: 1px solid; border-collapse: collapse; text-align: left; vertical-align: middle;">
+            Почтовым отправление по адресу:
+        </td>
+        <td style="width: 60%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+            <#if form.checkbox_3?has_content && form.checkbox_3 == 'on'><#if form.additionalRequesters[0].declarant_representative_residenceAddress?has_content>
+                    ${form.additionalRequesters[0].declarant_representative_residenceAddress!""}<#else>
+                        ${order.requester.residenceAddress!''}${form.additionalRequesters[0].mailingAddress!''}</#if></#if>
+        </td>
+    </tr>
+    <tr>
+        <td style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+            
+        </td>
+        <td style="width: 30%; border: 1px solid; border-collapse: collapse; text-align: left; vertical-align: middle;">
+            Выдать через МФЦ по адресу (в случае подачи заявления в МФЦ):
+        </td>
+        <td style="width: 60%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+            
+        </td>
+    </tr>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                ${cDate?string("dd.MM.yyyy")}</td>
+            <td style="width: 40%;"></td>
+            <td style="width: 30%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: center; vertical-align: top;"></td>
+            <td></td>
+            <td style="border: 0px solid; text-align: center; vertical-align: top;">(подпись заявителя)</td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="right"
+    style="width:70%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td rowspan="2" style="border: 1px solid; text-align: center; vertical-align: middle;">
+                Регистрационный номер заявления
+            </td>
+            <td rowspan="2" style="border: 1px solid; text-align: center; vertical-align: middle;">
+                Дата, время принятия заявления
+            </td>
+            <td colspan="2" style="border: 1px solid; text-align: center; vertical-align: middle;">
+                Документы, удостоверяющие личность заявителя, проверены. Заявление принял
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid; text-align: center; vertical-align: middle;">
+                ФИО
+            </td style="border: 1px solid; text-align: center; vertical-align: middle;">
+            <td style="border: 1px solid; text-align: center; vertical-align: middle;">
+                Подпись
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid; text-align: center; vertical-align: middle;">${order.getOrderNumber()}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: middle;">${cDate?string("dd.MM.yyyy,
+                HH:mm")}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: middle;">
+                ${order.getUser().lastName!""}${order.getUser().firstName?substring(0,1)}
+                ${order.getUser().patronymic?substring(0,1)}</td>
+            <td style="border: 1px solid; text-align: center; vertical-align: middle;"></td>
+        </tr>
+    </tbody>
+</table>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+  <meta charset="UTF-8">
+  </meta>
+  <style>
+  table {
+    border-collapse: collapse;
+    border: none;
+    margin: auto;
+    width: 210mm;
+  }
+
+  td {
+    font-family: 'times new roman', times, serif;
+    font-size: 14px;
+  }
+
+  .all-tr {
+    height: 18px;
+  }
+
+  .main-text-td {
+    height: 18px;
+    vertical-align: bottom;
+    font-size: 14px;
+    text-align: justify;
+    text-indent: 20px;
+  }
+
+  .title-td {
+    height: 18px;
+    vertical-align: middle;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .full-border-td {
+    vertical-align: middle;
+    font-size: 14px;
+    text-align: justify;
+    border: 1px solid;
+  }
+
+  .border-bottom-td {
+    border-bottom: 1px solid;
+    vertical-align: bottom;
+    text-align: justify;
+    font-size: 14px;
+  }
+
+  .add-text-td {
+    vertical-align: top;
+    text-align: center;
+    font-size: 12px;
+  }
+  </style>
+</head>
+
+<body>
+  <div>
+    <table>
+      <tr class="all-tr">
+        <td colspan="11" class="title-td">Заявление</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="title-td">гражданина о выдаче заключения органа опеки и попечительства о</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="title-td">возможности временной передачи ребенка (детей) в семью</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td class="main-text-td">Я,</td>
+        <td colspan="10" class="border-bottom-td" style="text-align: center;">
+          ${surname_1} ${firstname_1}
+          <#if
+            middlename_1??>
+            ${middlename_1}
+          </#if>
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td></td>
+        <td colspan="10" class="add-text-td">(фамилия, имя, отчество (при наличии), в том числе имевшиеся ранее, в
+          именительном падеже)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td" style="text-align: center;">
+          ${birthday_1}, ${birthplace_1}
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(число, месяц, год и место рождения)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="2" class="main-text-td">Гражданство</td>
+        <td colspan="5" class="border-bottom-td"></td>
+        <td colspan="1"></td>
+        <td colspan="3">Документ, удостоверяющий личность:</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td" style="text-align: center;">
+          ${series_1} ${number_1}, ${issued_date_1}, ${issued_by_1}
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(серия, номер, когда и кем выдан)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="3" class="main-text-td">Адрес места жительства</td>
+        <td colspan="8" class="border-bottom-td">
+          ${reg_fullAddress_2}
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(указывается полный адрес места жительства, подтвержденный регистрацией
+          места жительства, в случае его отсутствия ставится прочерк)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="3" class="main-text-td">Адрес места пребывания</td>
+        <td colspan="8" class="border-bottom-td" style="text-align: center;">-----</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(заполняется, если имеется подтвержденное регистрацией место пребывания, в
+          том числе при наличии подтвержденного регистрацией места жительства. Указывается полный адрес места
+          пребывания, в случае его отсутствия ставится прочерк)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="4" class="main-text-td">Адрес места фактического проживания</td>
+        <td colspan="7" class="border-bottom-td">
+          <#if
+            fact_fullAddress_2??>
+            ${fact_fullAddress_2}
+          </#if>
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(заполняется, если адрес места фактического проживания не совпадает с
+          адресом места жительства или местом пребывания либо не имеется подтвержденного регистрацией места жительства и
+          места пребывания)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(указать субъекты Российской Федерации, в которых проживал(а) ранее, в том
+          числе проходил службу в Советской Армии, Вооруженных Силах Российской Федерации, обучался(лась)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="2" class="main-text-td">Номер телефона</td>
+        <td colspan="9" class="border-bottom-td" style="text-align: center;">
+          ${phone_1}
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="2"></td>
+        <td colspan="9" class="add-text-td">(указывается при наличии)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">Сведения о наличии (отсутствии) судимости и (или) факте уголовного
+          преследования:</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">не имел и не имею судимости за преступления против жизни и здоровья,
+          свободы, чести и достоинства личности, половой неприкосновенности и половой свободы личности, против семьи и
+          несовершеннолетних, здоровья населения и общественной нравственности, а также против общественной
+          безопасности, мира и безопасности человечества</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">не подвергался и не подвергаюсь уголовному преследованию за преступления
+          против жизни и здоровья, свободы, чести и достоинства личности, половой неприкосновенности и половой свободы
+          личности, против семьи и несовершеннолетних, здоровья населения и общественной нравственности, а также против
+          общественной безопасности, мира и безопасности человечества</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11">не имею неснятую или непогашенную судимость за тяжкие или особо тяжкие преступления</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">Сведения о гражданах, зарегистрированных по месту жительства гражданина
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11">
+          <div>
+            <table>
+              <tr class="all-tr">
+                <td class="full-border-td" style="text-align: center;">№</td>
+                <td class="full-border-td" style="text-align: center;">Фамилия, имя, отчество (при наличии)</td>
+                <td class="full-border-td" style="text-align: center;">Год рождения</td>
+                <td class="full-border-td" style="text-align: center;">Родственное отношение к ребенку</td>
+                <td class="full-border-td" style="text-align: center;">С какого времени зарегистрирован и проживает</td>
+              </tr>
+              <#if question_1=="Да">
+                <#assign index=1>
+                  <#list 1..20 as i>
+                    <#assign relationVar="relation_" + i>
+                      <#if .data_model[relationVar]??>
+                        <#assign relation=.data_model["relation_" + i]!"" />
+                        <#assign last_name=.data_model["last_name_" + i]!"" />
+                        <#assign first_name=.data_model["first_name_" + i]!"" />
+                        <#assign middle_name=.data_model["middle_name_" + i]!"" />
+                        <#assign birth_day=.data_model["birth_day_" + i]!"" />
+                        <tr class="all-tr">
+                          <td class="full-border-td" style="text-align: center;">
+                            ${index}
+                          </td>
+                          <td class="full-border-td" style="text-align: center;">
+                            ${last_name} ${first_name} ${middle_name}
+                          </td>
+                          <td class="full-border-td" style="text-align: center;">
+                            ${birth_day[0..3]}
+                          </td>
+                          <td class="full-border-td" style="text-align: center;">
+                            ${relation_1}
+                          </td>
+                          <td class="full-border-td" style="text-align: center;">
+                            -----
+                          </td>
+                        </tr>
+                        <#assign index=index + 1>
+                      </#if>
+                  </#list>
+              </#if>
+              <tr class="all-tr">
+                <td class="full-border-td" style="width: 5%"></td>
+                <td class="full-border-td" style="width: 30%"></td>
+                <td class="full-border-td" style="width: 15%"></td>
+                <td class="full-border-td" style="width: 20%"></td>
+                <td class="full-border-td" style="width: 30%"></td>
+              </tr>
+            </table>
+          </div>
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11">прошу выдать мне заключение о возможности временной передачи в семью ребенка (детей)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(фамилия, имя, отчество (при наличии) ребенка (детей), число, месяц, год
+          рождения)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">Жилищные условия, состояние здоровья и характер работы позволяют мне
+          временно взять ребенка (детей) в свою семью.</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">Дополнительно могу сообщить о себе следующее:</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="add-text-td">(указываются наличие у гражданина необходимых знаний и навыков в воспитании
+          детей, сведения о профессиональной деятельности, о прохождении подготовки лиц, желающих принять на воспитание
+          в свою семью ребенка, оставшегося без попечения родителей на территории Российской Федерации)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td class="main-text-td">Я,</td>
+        <td colspan="10" class="border-bottom-td" style="text-align: center;">
+          ${surname_1} ${firstname_1}
+          <#if
+            middlename_1??>
+            ${middlename_1}
+          </#if>
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td></td>
+        <td colspan="10" class="add-text-td">(фамилия, имя, отчество (при наличии)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11">даю согласие на обработку и использование моих персональных данных, содержащихся в настоящем
+          заявлении и в предоставленных мною документах.</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">К заявлению прилагаю следующие документы:</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">справка лечебно-профилактической медицинской организации об отсутствии
+          инфекционных заболеваний в открытой форме или психических заболеваний, наркомании, токсикомании, алкоголизма
+          либо заключение по форме N 164/у (заключение о результатах медицинского освидетельствования граждан,
+          намеревающихся усыновить (удочерить), взять под опеку (попечительство), в приемную или патронатную семью
+          детей-сирот и детей, оставшихся без попечения родителей)</td>
+      </tr>
+      <#if question_2=="Да">
+        <tr class="all-tr">
+          <td colspan="11" class="main-text-td">копия справки об отсутствии судимости</td>
+        </tr>
+      </#if>
+      <#if question_3=="Да">
+        <tr class="all-tr">
+          <td colspan="11" class="main-text-td">копия документа, подтверждающего наличие знаний и навыков в воспитании детей</td>
+        </tr>
+      </#if>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">Иные документы:</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="border-bottom-td"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11" class="main-text-td">Способ получения результата предоставления государственной услуги (нужное
+          отметить знаком "V"):</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11">
+          <div>
+            <table>
+              <tr class="all-tr">
+                <#if question_4=="Лично в ведомстве">
+                  <td class="full-border-td" style="text-align: center;">V</td>
+                  <#else>
+                    <td class="full-border-td" style="text-align: center;"></td>
+                </#if>
+                <td colspan="1"></td>
+                <td>в органе опеки и попечительства</td>
+              </tr>
+              <tr class="all-tr">
+                <#-- Если добавится значение для получения по почте, то исправить temp_str -->
+                  <#if question_4=="temp_str">
+                    <td class="full-border-td" style="text-align: center;">V</td>
+                    <#else>
+                      <td class="full-border-td" style="text-align: center;"></td>
+                  </#if>
+                  <td colspan="1"></td>
+                  <td>через организации федеральной почтовой связи.</td>
+              </tr>
+              <tr class="all-tr">
+                <#if question_4=="В личном кабинете">
+                  <td class="full-border-td" style="text-align: center;">V</td>
+                  <#else>
+                    <td class="full-border-td" style="text-align: center;"></td>
+                </#if>
+                <td colspan="1"></td>
+                <td style="width: 95%">через ЕПГУ</td>
+              </tr>
+            </table>
+          </div>
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="11"></td>
+      </tr>
+      <tr class="all-tr">
+        <td>Заявитель</td>
+        <td colspan="8" class="border-bottom-td" style="text-align: center;">
+          ${surname_1} ${firstname_1}
+          <#if
+            middlename_1??>
+            ${middlename_1}
+          </#if>
+        <td colspan="1" class="border-bottom-td">/</td>
+        <td colspan="1" class="border-bottom-td"></td>
+        </td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="2"></td>
+        <td colspan="9" class="add-text-td">(Ф.И.О. подпись)</td>
+      </tr>
+      <tr class="all-tr">
+        <td colspan="3">Дата подачи заявления</td>
+        <td colspan="2" class="border-bottom-td" style="text-align: center;">
+          ${.vars["StatementDate"]}
+        </td>
+        <td>г.</td>
+        <td colspan="5"></td>
+      </tr>
+      <tr class="all-tr">
+        <td style="width: 8%"></td>
+        <td style="width: 8%"></td>
+        <td style="width: 8%"></td>
+        <td style="width: 8%"></td>
+        <td style="width: 8%"></td>
+        <td style="width: 10%"></td>
+        <td style="width: 10%"></td>
+        <td style="width: 10%"></td>
+        <td style="width: 10%"></td>
+        <td style="width: 10%"></td>
+        <td style="width: 10%"></td>
+      </tr>
+    </table>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,189 @@
+<table align="right" style="width:50%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="6" style="border-bottom: 0px solid; text-align: center;">
+                Начальнику Департамента по социальной политике мэрии г. Кызыла
+            </td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border-bottom: 1px solid; text-align: center;"></td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid;">От</td>
+            <td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                    ${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                ЗАЯВЛЕНИЕ
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: justify;">
+                Прошу выдать справку о признани гражданина (семьи) малоимущим (малоимущей) для получения государственной социальной помощи.
+            </td>
+        </tr>
+        <tr>
+            <td colspan="1" style="border: 0px solid; text-align: justify;">
+                Даю согласие
+            </td>
+            <td colspan="5" style="border-bottom: 1px solid; text-align: justify;">
+                <#if order.getSubDepartment()?has_content>${order.getSubDepartment().getTitle()!''}<#else>${order.getDepartment().getTitle()!''}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border-bottom: 1px solid; text-align: justify;">
+                ${order.getSubDepartment().getAddress()!''}
+            </td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: center; vertical-align: top;">(наименование Департамента по социальной политике мэрии г. Кызыла, адрес)</td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: justify;">
+                на обработку содержащихся в настоящем заявлении персональных данных, то есть их сбор, систематизацию, накопление, хранение, уточнение (обновление, изменение), использование, распространение (в том числе передачу), обезличивание, блокирование, уничтожение.
+            </td>
+            
+        </tr>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: justify;">
+                Согласие на обработку персональных данных, содержащихся в настоящем заявлении, действует до даты подачи заявления об отзыве настоящего согласия.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td style="border: 0px solid;">К заявлению прилагаются:</td>
+		</tr>
+		<tr>
+			<td style="border-bottom: 1px solid;">1.</td>
+		</tr>
+		<tr>
+			<td style="border-bottom: 1px solid;">2.</td>
+		</tr>
+        <tr>
+			<td style="border-bottom: 1px solid;">3.</td>
+		</tr>
+	</tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                Подпись заявителя ______________
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%;  font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; border: 0px solid; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Регистрационный номер заявления: <u>${order.getOrderNumber()}</u>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Дата приёма заявления: <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Подпись специалиста _____________
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: top;">
+                линия отреза
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>РАСПИСКА-УВЕДОМЛЕНИЕ</b>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: justify;">
+                Документы для получения справки о признании гражданина (семьи) малоимущим (малоимущей) для получения государственной помощи <u>${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}</u> приняты <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Регистрационный номер заявления: <u>${order.getOrderNumber()}</u>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Дата приёма заявления: <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Подпись специалиста _____________
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Контактный телефон: <u>${order.getMfc().getPhoneNumber()!""}</u>
+            </td>
+        </tr>
+    </tbody>
+</table>

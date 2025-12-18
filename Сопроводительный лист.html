@@ -1,0 +1,154 @@
+<#import "utils.ftl" as utils>
+<#import "receipt_documents_table_22.ftl" as receiptDocuments>
+
+<table align="center"
+    style="vertical-align: top; width: 95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: left;">
+                <b>${.now?string("dd.MM.yyyy, HH:mm")}</b>
+            </td>
+            <td style="width: 85%; border: 0px solid; text-align: right;">
+                <b>Заявление ${order.getOrderNumber()}</b>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: right;">
+                <img align="top" height="100px" src="images/logo_my-doc.bmp" width="140px" />
+            </td>
+            <td
+                style="width: 85%; border: 0px solid; text-align: right; text-transform: uppercase;">
+                <b>
+                    <#if order.getSubDepartment()?has_content>
+                        ${order.getSubDepartment().getTitle()!''}<#else>
+                            ${order.getDepartment().getTitle()!''}</#if>
+                </b><br /><br />
+                <b>ГОСУДАРСТВЕННОЕ АВТОНОМНОЕ УЧРЕЖДЕНИЕ</b><br />
+                <b>"МНОГОФУНКЦИОНАЛЬНЫЙ ЦЕНТР ПРЕДОСТАВЛЕНИЯ</b><br />
+                <b>ГОСУДАРСТВЕННЫХ И МУНИЦИПАЛЬНЫХ УСЛУГ</b><br />
+                <b>НА ТЕРРИТОРИИ РЕСПУБЛИКИ ТЫВА"</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="vertical-align: top; width: 95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; text-align: center;"><b>Сопроводительный
+                    лист</b></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="vertical-align: top; width: 95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <tr>
+            <td style="border: 0px solid; text-align: left;">
+                Заявитель <u>${order.requester.lastName!''} ${order.requester.firstName!''}
+                    ${order.requester.patronymic!''}</u>,
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: left;">
+                зарегистрированный(ая) по адресу:
+                <u>${order.requester.registrationAddress!''}</u>,
+                проживающий(ая) по адресу: <u>${order.requester.residenceAddress!''}</u>,
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: left;">
+                контактный телефон: <u>${order.requester.mobilePhone!''}</u>,
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: left;">
+                в рамках подачи заявления на предоставление государственной/муниципальной
+                услуги: <u>${order.getServiceTitle()!''}</u>,
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; text-align: left;">
+                предоставил следующие документы:
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="vertical-align: top; width: 95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <@receiptDocuments.DocumentsTable 'Altay' />
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="vertical-align: top; width: 95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left;">
+                Итого:
+            </td>
+            <td style="width: 40%; text-align: center; border-bottom: 1px solid;">
+                ${utils.getFileUploadCount(form)}(${cpguUtils['digitsToText'](utils.getFileUploadCount(form))})
+            </td>
+            <td style="width: 50%; border: 0px;"></td>
+        </tr>
+        <tr>
+            <td style="width: 10%; border: 0px solid; text-align: left;"></td>
+            <td
+                style="width: 40%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                (количество документов цифрами и прописью)
+            </td>
+            <td style="width: 50%; border: 0px;"></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="vertical-align: top; width: 95%; border-collapse: collapse; font-size: 14px; font-family: times new roman, times, serif;">
+    <tbody>
+        <tr>
+            <td colspan="4" style="width: 100%; border: 0px solid; text-align: left;">
+                Дата приема документов <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4" style="width: 100%; border: 0px solid; text-align: left;">
+                Регистрационный номер дела: <u>${order.getOrderNumber()}</u>,
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 30%; border: 0px solid; text-align: left;">
+                Документы принял(а) ГАУ МФЦ
+            </td>
+            <td style="width: 30%; border-bottom: 1px solid; text-align: center;">
+                ${order.getUser().lastName!''} ${order.getUser().firstName?substring(0,1)!''}.
+                ${order.getUser().patronymic?substring(0,1)!''}.
+            </td>
+            <td style="width: 5%; border-bottom: 0px solid; text-align: center;"></td>
+            <td style="width: 35%; border-bottom: 1px solid; text-align: left;">
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 30%; border: 0px solid; text-align: left;">
+                РТ в г.Кызыле
+            </td>
+            <td
+                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                (фамилия, инициалы)
+            </td>
+            <td style="width: 5%; border-bottom: 0px solid; text-align: center;"></td>
+            <td
+                style="width: 35%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12px;">
+                (подпись)
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" style="width: 15%; border: 0px solid; text-align: left;">
+                Контактный телефон: <u>${order.getUser().phone!''}</u>
+        </tr>
+    </tbody>
+</table>

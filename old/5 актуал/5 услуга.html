@@ -1,0 +1,212 @@
+<table align="center" style="width: 210mm;">
+    <tbody>
+        <tr style="min-height: 18px;">
+            <td style="width: 100%; border: 0px solid;">
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"> </td>
+                            <td colspan="2" style="border: 0px solid; text-align: left;">
+                                
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"></td>
+                            <td style="width: 40%; border-bottom: 1px solid; text-align: center;"></td>
+                            <td style="width: 10%; border: 0px solid; text-align: left;">района</td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"></td>
+                            <td colspan="2" style="border-bottom: 1px solid; text-align: center;">
+								<#if surname_1?has_content>
+									${surname_1} ${firstname_1} <#if middlename_1?has_content>${middlename_1}</#if>
+								</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"></td>
+                            <td colspan="2" style="border: 0px solid; text-align: center; font-size: 12px;">
+                                (Фамилия, имя, отчество заявителя - законного представителя несовершеннолетнего (опекуна (попечителя), приемного родителя)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"> </td>
+                            <td style="width: 21%; border: 0px solid; text-align: left;">проживающего по адресу:</td>
+                            <td style="width: 29%; border-bottom: 1px solid; text-align: left;">
+								<#if reg_fullAddress_2?has_content>
+    								Индекс: ${reg_index_2}, Город: ${reg_city_2},
+								</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"> </td>
+                            <td colspan="2" style="border-bottom: 1px solid; text-align: left;">
+								<#if reg_fullAddress_2?has_content>
+    								Улица: ${reg_street_2} 
+    							<#if reg_house_2?has_content>Дом: ${reg_house_2}</#if>
+    							<#if reg_building_2?has_content>, Корп: ${reg_building_2}</#if>
+    							<#if reg_apartment_2?has_content>, Кв: ${reg_apartment_2}</#if>
+								</#if>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"> </td>
+                            <td style="width: 31%; border: 0px solid; text-align: left;">документ, удостоверяющий личность</td>
+                            <td style="width: 19%; border-bottom: 1px solid; text-align: left;">
+								<#if series?has_content>${series} 
+								<#if number?has_content>№ ${number}</#if>
+								<#elseif series_1?has_content>${series_1} 
+    							<#if number_1?has_content>№ ${number_1}</#if>
+								</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"></td>
+                            <td colspan="2" style="border-bottom: 1px solid; text-align: left;">
+								<#if emitter?has_content>${emitter}, 
+    							<#if date?has_content>${date}</#if>
+								<#elseif issued_by_1?has_content>${issued_by_1},
+    							<#if issued_date_1?has_content>${issued_date_1}</#if>
+								</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"></td>
+                            <td colspan="2" style="border: 0px solid; text-align: center; font-size: 12px;">
+                                (вид документа) серия, номер, кем и когда выдан)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="width: 50%; border: 0px solid; text-align: left;"> </td>
+                            <td style="width: 5%; border: 0px solid; text-align: left;">тел.</td>
+                            <td style="width: 45%; border-bottom: 1px solid; text-align: left;">
+								<#if phone_1?has_content>${phone_1}</#if>                            
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="border: 0px solid; text-align: center; vertical-align: bottom;">
+                                <b>Заявление</b>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td colspan="6" style="border: 0px solid; text-align: justify; vertical-align: bottom;">
+                                Прошу освободить меня от исполнения обязанностей опекуна (попечителя) в отношении подопечного (подопечных):
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td colspan="5" style="width: 20%; border-bottom: 1px solid; text-align: center;">
+								<#if Fam?has_content>
+    								${Fam} ${Im} <#if Otch?has_content>${Otch}</#if>, ${birth}
+								</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td colspan="5" style="border: 0px solid; text-align: center; font-size: 12px;">
+                                (Ф.И.О., год рождения)
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td colspan="5" style="border: 0px solid; text-align: left;">
+                                в связи с тем, что
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td colspan="5" style="width: 20%; border-bottom: 1px solid; text-align: center;">
+                            <#if prichina?has_content>${prichina}</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td colspan="5" style="border: 0px solid; text-align: center; font-size: 12px;">
+                                (указать причины для освобождения опекуна (или попечителя) от исполнения им своих обязанностей)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="width: 20%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+								<#if StatementDate?has_content>
+									${StatementDate}
+								</#if>     
+							</td>
+                            <td style="width: 40%; border: 0px solid; text-align: left; vertical-align: bottom;">г.</td>
+                            <td style="width: 20%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;"></td>
+                            <td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom;"></td>
+                            <td style="width: 35%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+								<#if surname_1?has_content>
+									${surname_1} ${firstname_1} <#if middlename_1?has_content>${middlename_1}</#if>
+								</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 20%; border: 0px solid; text-align: center; font-size: 12px;"></td>
+                            <td style="width: 40%; border: 0px solid; text-align: center; font-size: 12px;"></td>
+                            <td style="width: 20%; border: 0px solid; text-align: center; font-size: 12px;">(подпись)</td>
+                            <td style="width: 5%; border: 0px solid; text-align: center; font-size: 12px;"></td>
+                            <td style="width: 35%; border: 0px solid; text-align: center; font-size: 12px;">(Ф.И.О.)</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="border: 0px solid; text-align: left; vertical-align: bottom;">Согласен (согласна) / не  согласен  (не  согласна)  на  оказание  семье профессионального сопровождения. (нужное подчеркнуть)</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 18px;">
+                            <td style="width: 20%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+								<#if StatementDate?has_content>
+									${StatementDate}
+								</#if>     
+							</td>
+                            <td style="width: 40%; border: 0px solid; text-align: left; vertical-align: bottom;">г.</td>
+                            <td style="width: 20%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;"></td>
+                            <td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom;"></td>
+                            <td style="width: 35%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+								<#if Fam?has_content>
+    								${Fam} ${Im} <#if Otch?has_content>${Otch}</#if>
+								</#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 18px;">
+                            <td style="width: 20%; border: 0px solid; text-align: center; font-size: 12px;"></td>
+                            <td style="width: 40%; border: 0px solid; text-align: center; font-size: 12px;"></td>
+                            <td style="width: 20%; border: 0px solid; text-align: center; font-size: 12px;">(подпись)</td>
+                            <td style="width: 5%; border: 0px solid; text-align: center; font-size: 12px;"></td>
+                            <td style="width: 35%; border: 0px solid; text-align: center; font-size: 12px;">(Ф.И.О.)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>

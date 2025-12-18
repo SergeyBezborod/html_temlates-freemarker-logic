@@ -1,0 +1,454 @@
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 55%; border-bottom: 0px solid; text-align: right; vertical-align: top;">
+                Место подачи:
+            </td>
+            <td style="width: 10%; border-bottom: 0px solid; text-align: center; vertical-align: middle;">
+                <table align="center"
+                    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+                    <tbody>
+                        <tr>
+                            <td style="border: 1px solid; width: 50%; text-align: center; border-collapse: collapse;">${form.textfield_2?substring(0,1)}</td>
+                            <td style="border: 1px solid; width: 50%; text-align: center; border-collapse: collapse;">${form.textfield_2?substring(1,2)}</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style="border: 0px; text-align: center; font-size: 8px;">
+                                код субъекта РФ
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+            <td style="width: 15%; border-bottom: 0px solid; text-align: center; vertical-align: middle;">
+                <table align="center"
+                    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+                    <tbody>
+                        <tr>
+                            <td style="border: 1px solid; width: 33.33%; text-align: center; border-collapse: collapse;">
+                                ${form.textfield_1?substring(0,1)}
+                            </td>
+                            <td style="border: 1px solid; width: 33.33%; text-align: center; border-collapse: collapse;">
+                                ${form.textfield_1?substring(1,2)}
+                            </td>
+                            <td style="border: 1px solid; width: 33.33%; text-align: center; border-collapse: collapse;">
+                                ${form.textfield_1?substring(2,3)}
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="border: 0px; text-align: center; font-size: 8px;">
+                                № МФЦ
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+            <td style="width: 20%; border-bottom: 0px solid; text-align: center; vertical-align: middle;">
+                <table align="center"
+                    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+                    <tbody>
+                        <tr>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(0,1)}
+                            </td>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(1,2)}
+                            </td>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(2,3)}
+                            </td>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(3,4)}
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="4" style="border: 0px; text-align: center; font-size: 8px;">
+                                № УИК
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>ЗАЯВЛЕНИЕ</b>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>об аннулировании включения избирателя в список избирателей по месту нахождения</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <tdstyle="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Прошу включить меня в список избирателей на выборах депутатов Верховного Хурала (парламента) Республики Тыва четвертого созыва <u>8 сентября 2024</u> года на избирательном участке по месту жительства.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; border-collapse: collapse;">Фамилия</td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;">
+                <#if order.requester.lastName?substring(0,1)?has_content>
+                ${order.requester.lastName?substring(0, 1)}
+                </#if>
+            </td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(1,2)?has_content>${order.requester.lastName?substring(1, 2)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(2,3)?has_content>${order.requester.lastName?substring(2, 3)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(3,4)?has_content>${order.requester.lastName?substring(3, 4)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(4,5)?has_content>${order.requester.lastName?substring(4, 5)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(5,6)?has_content>${order.requester.lastName?substring(5, 6)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;">
+                <#if order.requester.lastName?substring(6,7)?has_content>
+                    ${order.requester.lastName?substring(6, 7)}
+                </#if>
+            </td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(7,8)?has_content>${order.requester.lastName?substring(7, 8)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(8,9)?has_content>${order.requester.lastName?substring(8, 9)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(9,10)?has_content>${order.requester.lastName?substring(9, 10)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(10,11)?has_content>${order.requester.lastName?substring(10, 11)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(11,12)?has_content>${order.requester.lastName?substring(11, 12)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(12,13)?has_content>${order.requester.lastName?substring(12, 13)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(13,14)?has_content>${order.requester.lastName?substring(13, 14)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(14,15)?has_content>${order.requester.lastName?substring(14, 15)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(15,16)?has_content>${order.requester.lastName?substring(15, 16)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(16,17)?has_content>${order.requester.lastName?substring(16, 17)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(17,18)?has_content>${order.requester.lastName?substring(17, 18)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(18,19)?has_content>${order.requester.lastName?substring(18, 19)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(19,20)?has_content>${order.requester.lastName?substring(19, 20)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(20,21)?has_content>${order.requester.lastName?substring(20, 21)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(21,22)?has_content>${order.requester.lastName?substring(21, 22)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(22,23)?has_content>${order.requester.lastName?substring(22, 23)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(23,24)?has_content>${order.requester.lastName?substring(23, 24)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.lastName?substring(24,25)?has_content>${order.requester.lastName?substring(24, 25)}</#if></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; border-collapse: collapse;">Имя</td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(0,1)?has_content>${order.requester.firstName?substring(0, 1)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(1,2)?has_content>${order.requester.firstName?substring(1, 2)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(2,3)?has_content>${order.requester.firstName?substring(2, 3)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(3,4)?has_content>${order.requester.firstName?substring(3, 4)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(4,5)?has_content>${order.requester.firstName?substring(4, 5)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(5,6)?has_content>${order.requester.firstName?substring(5, 6)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(6,7)?has_content>${order.requester.firstName?substring(6, 7)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(7,8)?has_content>${order.requester.firstName?substring(7, 8)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(8,9)?has_content>${order.requester.firstName?substring(8, 9)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(9,10)?has_content>${order.requester.firstName?substring(9, 10)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(10,11)?has_content>${order.requester.firstName?substring(10, 11)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(11,12)?has_content>${order.requester.firstName?substring(11, 12)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(12,13)?has_content>${order.requester.firstName?substring(12, 13)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(13,14)?has_content>${order.requester.firstName?substring(13, 14)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(14,15)?has_content>${order.requester.firstName?substring(14, 15)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(15,16)?has_content>${order.requester.firstName?substring(15, 16)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(16,17)?has_content>${order.requester.firstName?substring(16, 17)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(17,18)?has_content>${order.requester.firstName?substring(17, 18)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(18,19)?has_content>${order.requester.firstName?substring(18, 19)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(19,20)?has_content>${order.requester.firstName?substring(19, 20)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(20,21)?has_content>${order.requester.firstName?substring(20, 21)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(21,22)?has_content>${order.requester.firstName?substring(21, 22)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(22,23)?has_content>${order.requester.firstName?substring(22, 23)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(23,24)?has_content>${order.requester.firstName?substring(23, 24)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.firstName?substring(24,25)?has_content>${order.requester.firstName?substring(24, 25)}</#if></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; border-collapse: collapse;">Отчество</td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(0,1)?has_content>${order.requester.patronymic?substring(0, 1)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(1,2)?has_content>${order.requester.patronymic?substring(1, 2)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(2,3)?has_content>${order.requester.patronymic?substring(2, 3)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(3,4)?has_content>${order.requester.patronymic?substring(3, 4)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(4,5)?has_content>${order.requester.patronymic?substring(4, 5)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(5,6)?has_content>${order.requester.patronymic?substring(5, 6)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(6,7)?has_content>${order.requester.patronymic?substring(6, 7)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(7,8)?has_content>${order.requester.patronymic?substring(7, 8)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(8,9)?has_content>${order.requester.patronymic?substring(8, 9)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(9,10)?has_content>${order.requester.patronymic?substring(9, 10)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(10,11)?has_content>${order.requester.patronymic?substring(10, 11)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(11,12)?has_content>${order.requester.patronymic?substring(11, 12)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(12,13)?has_content>${order.requester.patronymic?substring(12, 13)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(13,14)?has_content>${order.requester.patronymic?substring(13, 14)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(14,15)?has_content>${order.requester.patronymic?substring(14, 15)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(15,16)?has_content>${order.requester.patronymic?substring(15, 16)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(16,17)?has_content>${order.requester.patronymic?substring(16, 17)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(17,18)?has_content>${order.requester.patronymic?substring(17, 18)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(18,19)?has_content>${order.requester.patronymic?substring(18, 19)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(19,20)?has_content>${order.requester.patronymic?substring(19, 20)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(20,21)?has_content>${order.requester.patronymic?substring(20, 21)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(21,22)?has_content>${order.requester.patronymic?substring(21, 22)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(22,23)?has_content>${order.requester.patronymic?substring(22, 23)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(23,24)?has_content>${order.requester.patronymic?substring(23, 24)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.patronymic?substring(24,25)?has_content>${order.requester.patronymic?substring(24, 25)}</#if></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 15%; border: 0px solid; border-collapse: collapse;">Дата рождения</td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(0,1)?has_content>${order.requester.birthDate?substring(0, 1)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(1,2)?has_content>${order.requester.birthDate?substring(1, 2)}</#if></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(3,4)?has_content>${order.requester.birthDate?substring(3, 4)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(4,5)?has_content>${order.requester.birthDate?substring(4, 5)}</#if></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(6,7)?has_content>${order.requester.birthDate?substring(6, 7)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(7,8)?has_content>${order.requester.birthDate?substring(7, 8)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(8,9)?has_content>${order.requester.birthDate?substring(8, 9)}</#if></td>
+            <td style="width: 3.4%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.birthDate?substring(9,10)?has_content>${order.requester.birthDate?substring(9, 10)}</#if></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 3.4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 55%; border: 0px solid; border-collapse: collapse;">Паспорт гражданина Российской
+                Федерации</td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.series?substring(0,1)?has_content>${order.requester.document.series?substring(0, 1)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.series?substring(1,2)?has_content>${order.requester.document.series?substring(1, 2)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.series?substring(2,3)?has_content>${order.requester.document.series?substring(2, 3)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.series?substring(3,4)?has_content>${order.requester.document.series?substring(3, 4)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.number?substring(0,1)?has_content>${order.requester.document.number?substring(0, 1)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.number?substring(1,2)?has_content>${order.requester.document.number?substring(1, 2)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.number?substring(2,3)?has_content>${order.requester.document.number?substring(2, 3)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.number?substring(3,4)?has_content>${order.requester.document.number?substring(3, 4)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.number?substring(4,5)?has_content>${order.requester.document.number?substring(4, 5)}</#if></td>
+            <td style="width: 4.5%; border: 1px solid; text-align: center; border-collapse: collapse;"><#if order.requester.document.number?substring(5,6)?has_content>${order.requester.document.number?substring(5, 6)}</#if></td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid; border-collapse: collapse; vertical-align: top; font-size: 10px;">(в период
+                замены паспорта – временное удостоверение личности)</td>
+            <td colspan="10" style="border: 0px solid; border-collapse: collapse; vertical-align: top; font-size: 8px;">
+                (серия и номер)</td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="border: 0px; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Уведомлен(а) о том, что в соответствии со статьей 5.22 Кодекса Российской Федерации об административных правонарушениях получение в избирательной комиссии бюллетеня с целью проголосовать более одного раза в ходе одного и того же голосования влечет наложение административного штрафа в размере <u>тридцати тысяч рублей</u>.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px; text-align: left; vertical-align: bottom; font-size: 14px;"></td>
+        </tr>
+        <tr>
+            <td style="border: 0px; text-align: left; vertical-align: bottom; font-size: 14px;">
+                Уведомлен(а) о том, что все ранее поданные мной заявления о включении в список избирателей по месту нахождения аннулируются.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("dd")?substring(0,1)}</td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("dd")?substring(1,2)}</td>
+            <td style="width: 4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("MM")?substring(0,1)}</td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("MM")?substring(1,2)}</td>
+            <td style="width: 4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("yyyy")?substring(0,1)}</td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("yyyy")?substring(1,2)}</td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("yyyy")?substring(2,3)}</td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("yyyy")?substring(3,4)}</td>
+            <td style="width: 4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("HH")?substring(0,1)}</td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("HH")?substring(1,2)}</td>
+            <td style="width: 4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("mm")?substring(0,1)}</td>
+            <td style="width: 4%; border: 1px solid; text-align: center; border-collapse: collapse;">${cDate?string("mm")?substring(1,2)}</td>
+            <td style="width: 4%; border: 0px solid; text-align: center; border-collapse: collapse;"></td>
+            <td colspan="5" style="width: 20%; border-bottom: 1px solid; text-align: center; border-collapse: collapse;"></td>
+            <td colspan="3" rowspan="2" style="width: 12%; border: 0px solid; text-align: center; border-collapse: collapse;"><b>МП штампа</b></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border: 0px; text-align: center; vertical-align: top; font-size: 8px;">(число)</td>
+            <td style="width: 4%; border: 0px solid; border-collapse: collapse;"></td>
+            <td colspan="2" style="border: 0px; text-align: center; vertical-align: top; font-size: 8px;">(месяц)</td>
+            <td style="width: 4%; border: 0px solid; border-collapse: collapse;"></td>
+            <td colspan="4" style="border: 0px; text-align: center; vertical-align: top; font-size: 8px;">(год)</td>
+            <td style="width: 4%; border: 0px solid; border-collapse: collapse;"></td>
+            <td colspan="2" style="border: 0px; text-align: center; vertical-align: top; font-size: 8px;">(часы)</td>
+            <td style="width: 4%; border: 0px solid; border-collapse: collapse;"></td>
+            <td colspan="2" style="border: 0px; text-align: center; vertical-align: top; font-size: 8px;">(минуты)</td>
+            <td style="width: 4%; border: 0px solid; border-collapse: collapse;"></td>
+            <td colspan="5" style="border: 0px; text-align: center; vertical-align: top; font-size: 8px;">(подпись)</td>
+        </tr>
+    </tbody>
+</table>
+<hr style="border-top: 3px dotted #000000; color:#ffffff;">
+<br/>
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>ОТРЫВНАЯ ЧАСТЬ ЗАЯВЛЕНИЯ О ГОЛОСОВАНИИ ПО МЕСТУ НАХОЖДЕНИЯ (передается избирателю)</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+    <tbody>
+        <tr>
+            <td rowspan="2" style="width: 30%; border-bottom: 0px solid; text-align: left; vertical-align: middle;">
+                <b>МП штампа</b>
+            </td>
+            <td style="width: 25%; border-bottom: 0px solid; text-align: right; vertical-align: top;">
+                Место подачи:
+            </td>
+            <td style="width: 10%; border-bottom: 0px solid; text-align: center; vertical-align: middle;">
+                <table align="center"
+                    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+                    <tbody>
+                        <tr>
+                            <td style="border: 1px solid; width: 50%; text-align: center; border-collapse: collapse;">${form.textfield_2?substring(0,1)}</td>
+                            <td style="border: 1px solid; width: 50%; text-align: center; border-collapse: collapse;">${form.textfield_2?substring(1,2)}</td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" style="border: 0px; text-align: center; font-size: 8px;">
+                                код субъекта РФ
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+            <td style="width: 15%; border-bottom: 0px solid; text-align: center; vertical-align: middle;">
+                <table align="center"
+                    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+                    <tbody>
+                        <tr>
+                            <td style="border: 1px solid; width: 33.33%; text-align: center; border-collapse: collapse;">
+                                ${form.textfield_1?substring(0,1)}
+                            </td>
+                            <td style="border: 1px solid; width: 33.33%; text-align: center; border-collapse: collapse;">
+                                ${form.textfield_1?substring(1,2)}
+                            </td>
+                            <td style="border: 1px solid; width: 33.33%; text-align: center; border-collapse: collapse;">
+                                ${form.textfield_1?substring(2,3)}
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="border: 0px; text-align: center; font-size: 8px;">
+                                № МФЦ
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+            <td style="width: 20%; border-bottom: 0px solid; text-align: center; vertical-align: middle;">
+                <table align="center"
+                    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif; border-spacing: 0px; border-collapse: collapse;">
+                    <tbody>
+                        <tr>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(0,1)}
+                            </td>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(1,2)}
+                            </td>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(2,3)}
+                            </td>
+                            <td style="border: 1px solid; border-collapse: collapse;">
+                                ${form.textfield_0?substring(3,4)}
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="4" style="border: 0px; text-align: center; font-size: 8px;">
+                                № УИК
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<table align="center"
+    style="width: 95%; font-size: 14px; font-family: times new roman, times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="3" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" style="border-bottom: 0px solid; text-align: center; vertical-align: top; font-size: 8px;">
+                (фамилия, имя, отчество избирателя)
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${order.getUser().lastName!""} ${order.getUser().firstName?substring(0,1)}. ${order.getUser().patronymic?substring(0,1)}.
+            </td>
+            <td style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+            </td>
+            <td style="border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 14px;">
+                ${cDate?string("dd.MM.yyyy, HH:mm")!''}
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: top; font-size: 8px;">
+                (фамилия, инициалы лица, принявшего заявление)
+            </td>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: top; font-size: 8px;">
+                (подпись)
+            </td>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: top; font-size: 8px;">
+                (дата, время)
+            </td>
+        </tr>
+    </tbody>
+</table>

@@ -1,0 +1,196 @@
+<table align="right" style="width:50%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td colspan="6" style="border-bottom: 1px solid; text-align: center;">Начальнику ДЗИО и ФК Мэрии г. Кызыла</td>
+		</tr>
+		<tr>
+			<td style="border: 0px solid;">от</td>
+			<td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                ${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+            </td>
+		</tr>
+		<tr>
+			<td style="border: 0px solid;">проживающего по адресу</td>
+			<td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                ${order.requester.residenceAddress!''}
+            </td>
+		</tr>
+		<tr>
+			<td style="border: 0px solid;">телефон</td>
+			<td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                ${order.requester.mobilePhone!''}
+            </td>
+		</tr>
+		<tr>
+			<td style="border: 0px solid;">в лице</td>
+			<td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                ${form.additionalRequesters[0].declarant_representative_lastName!''} ${form.additionalRequesters[0].declarant_representative_firstName!''} ${form.additionalRequesters[0].declarant_representative_patronymic!''}
+            </td>
+		</tr>
+		<tr>
+			<td colspan="2" style="border: 0px solid;">на основании доверенности</td>
+			<td colspan="4" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                ${form.additionalRequesters[0].declarant_representative_warrant_name!''} ${form.additionalRequesters[0].declarant_representative_warrant_number!''} ${form.additionalRequesters[0].declarant_representative_warrant_authority!''} ${form.additionalRequesters[0].declarant_representative_warrant_date!''}
+            </td>
+		</tr>
+	</tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                ЗАЯВЛЕНИЕ
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td colspan="1" style="border: 0px solid; text-align: right;">
+                Я, 
+            </td>
+            <td colspan="5" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                ${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''},
+            </td>
+		</tr>
+		<tr>
+			<td colspan="6" style="border: 0px solid;">
+                желаю приобрести в свою собственность квартиру по адресу:
+            </td>
+		</tr>
+		<tr>
+			<td colspan="6" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                ${form.KLADR_0FullAddr!''}
+            </td>
+		</tr>
+    </tbody>
+</table>
+<br />
+<#assign clone=form.cloneablePanel_0>
+<table align="center" cellspacing="0" style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td colspan="7">В составе членов семьи:</td>
+		</tr>
+        <tr>
+            <td colspan="2" style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>ФИО</b>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>Дата рождения</b>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>Родственные отношения</b>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>Паспортные данные</b>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>Дата прописки</b>
+            </td>
+            <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                <b>Подпись</b>
+            </td>
+		</tr>
+        <#list 0..clone?size-1 as index>
+            <#if index < clone?size>
+                <tr>
+                    <td colspan="2" style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${clone[index].textfield_1} ${clone[index].textfield_2} ${clone[index].textfield_3}
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${clone[index].datefield_0}
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${clone[index].textfield_0}
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        Серия: ${clone[index].textfield_4}, номер: ${clone[index].textfield_5}, выдан: ${clone[index].textfield_6}, дата выдачи: ${clone[index].datefield_1}
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: center;">
+                        ${clone[index].datefield_2}
+                    </td>
+                    <td style="border: 1px solid; text-align: center; vertical-align: bottom;">
+                        _________
+                    </td>
+                </tr>
+            </#if>
+        </#list>
+	</tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td colspan="4" style="border: 0px solid; text-align: center;">
+                Ордер (выданный до 01.03.2005 г.) или договор социального найма № <u>${form.textfield_7}</u> от <u>${form.datefield_3}</u> решением
+            </td>
+		</tr>
+		<tr>
+            <td colspan="4" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                городской администрации, Мэрии г. Кызыла за № <u>${form.textfield_8}</u> от <u>${form.datefield_4}</u>.
+            </td>
+		</tr>
+        <tr>
+            <td colspan="4" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Число комнат <u>${form.textfield_9}</u>. Этаж <u>${form.textfield_10}</u>. Дом: <#if form.combobox_0 == 'Кирпичный'><u>кирпичный</u>, панельный, деревянный.</#if><#if form.combobox_0 == 'Панельный'>кирпичный, <u>панельный</u>, деревянный.</#if><#if form.combobox_0 == 'Деревянный'>кирпичный, панельный, <u>деревянный</u>.</#if>
+            </td>
+		</tr>
+        <tr>
+            <td colspan="4" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Общая площадь <u>${form.textfield_11}</u> кв.м, жилая площадь <u>${form.textfield_12}</u> кв.м.
+            </td>
+		</tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+	<tbody>
+		<tr>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;">${cDate?string("dd.MM.yyyy")}</td>
+			<td></td>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+		</tr>
+		<tr>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(дата)</td>
+			<td></td>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(подпись)</td>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(расшифровка)</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td colspan="5" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+            <td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(дата)</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">Специалист МФЦ</td>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+			<td colspan="2" style="border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+            <td colspan="1" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+		</tr>
+		<tr>
+			<td colspan="2"></td>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(подпись)</td>
+			<td colspan="2" style="border: 0px solid; text-align: center; vertical-align: top;">(расшифровка подписи)</td>
+            <td colspan="1" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+		</tr>
+	</tbody>
+</table>

@@ -1,0 +1,114 @@
+<table align="right" style="width:50%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="6" style="border-bottom: 0px solid; text-align: center;">Председателю администрации
+                Пий-Хемского кожууна</td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border-bottom: 0px solid; text-align: center;"></td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid;">от</td>
+            <td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].NameUl?has_content>${form.additionalRequesters[0].NameUl!''}<#else>
+                        ${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+                </#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid;">
+                <#if form.additionalRequesters[0].legalAddress?has_content>юридический адрес<#else>проживающего по
+                        адресу</#if>
+            </td>
+            <td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].legalAddress?has_content>
+                    ${form.additionalRequesters[0].legalAddress!''}<#else>${order.requester.residenceAddress!''}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 0px solid;">телефон</td>
+            <td colspan="5" style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                <#if form.additionalRequesters[0].PhoneNumberUl?has_content>
+                    ${form.additionalRequesters[0].PhoneNumberUl!''}<#elseif
+                        form.additionalRequesters[0].PhoneNumberUI?has_content>
+                        ${form.additionalRequesters[0].PhoneNumberUl!''}<#else>${order.requester.mobilePhone!''}</#if>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                ЗАЯВЛЕНИЕ
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: justify;">
+                Прошу утвердить схему расположения земельного участка на земельный участок из категории <#if
+                    form.combobox_0=='Земли населённого пункта'>земель населённого пункта<#else>земель
+                        сельскохозяйственного назначения, разрешенное использование - <u>${form.textfield_1!''}</u>
+                </#if>, общей площадью <u>${form.textfield_0!''}</u>кв.м, расположенный по адресу:
+                <u>${form.KLADR_0FullAddr!''}</u>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">Дата
+                <u>${cDate?string("dd.MM.yyyy")}</u></td>
+            <td></td>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">(подпись)
+                ______________</td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                Согласно Федерального закона №152 ФЗ "О персональных данных" от 27.07.2006г.
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                Я даю свое согласие на обработку персональных данных.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody> 
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                Дата <u>${cDate?string("dd.MM.yyyy")}</u>
+            </td>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                 (подпись) ______________
+            </td>
+        </tr>
+    </tbody>
+</table>

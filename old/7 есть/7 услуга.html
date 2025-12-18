@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="UTF-8" />
+    <style>
+        table {
+            border-collapse: collapse;
+            border: none;
+            margin: auto;
+            width: 210mm;
+        }
+
+        .all-tr {
+            height: 18px;
+        }
+
+        .main-text-td {
+            height: 18px;
+            vertical-align: bottom;
+            font-size: 14px;
+            text-align: justify;
+            text-indent: 20px;
+        }
+
+        .title-td {
+            height: 18px;
+            vertical-align: middle;
+            font-weight: bold;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .full-border-td {
+            vertical-align: middle;
+            font-size: 14px;
+            text-align: justify;
+            border: 1px solid;
+        }
+
+        .border-bottom-td {
+            border-bottom: 1px solid;
+            vertical-align: bottom;
+            text-align: justify;
+            font-size: 14px;
+        }
+
+        .add-text-td {
+            vertical-align: top;
+            text-align: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <table>
+            <tr class="all-tr">
+                <td style="width: 40%;" />
+                <td colspan="4" style="width: 60%;">В орган опеки и попечительства </td>
+            </tr>
+            <tr class="all-tr">
+                <td style="width: 40%;" />
+                <td colspan="4" class="border-bottom-td">${ved_title}</td>
+            </tr>
+            <tr class="all-tr">
+                <td style="width: 40%;" />
+                <td colspan="4" class="add-text-td">( указать район ) </td>
+            </tr>
+            <tr class="all-tr">
+                <td style="width: 40%;" />
+                <td style="width: 5%;">От </td>
+                <td colspan="3" class="border-bottom-td">
+                    <#if surname_1?has_content>
+                        ${surname_1} ${firstname_1} <#if middlename_1?has_content> middlename_1</#if>
+                    <#elseif surname_2?has_content>
+                        ${surname_2} ${firstname_2} <#if middlename_2?has_content> middlename_2</#if>
+                    </#if>
+                </td>
+            </tr>
+
+            <tr class="all-tr">
+                <td colspan="2" style="width: 45%;" />
+                <td colspan="3" class="add-text-td">(ФИО заявителя) </td>
+            </tr>
+            <tr class="all-tr">
+                <td style="width: 40%;" />
+                <td colspan="2" style="width: 20%;">Контактный телефон </td>
+                <td class="border-bottom-td">
+                    <#if phone_1?has_content>
+                        ${phone_1}
+                    <#elseif phone_2?has_content>
+                        ${phone_2}
+                    </#if>
+                </td>
+            </tr>
+        </table>
+        <table>
+            <tr class="all-tr">
+                <td colspan="8" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="title-td">
+                    ЗАЯВЛЕНИЕ
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="title-td">
+                    о временном помещении ребенка (детей)
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="title-td">
+                    в организацию для детей-сирот
+                </td>
+            </tr>
+        </table>
+        <table>
+            <tr class="all-tr">
+                <td class="main-text-td" style="width: 5%;">Я, </td>
+                <td class="border-bottom-td">
+                    <#if surname_1?has_content>
+                        ${surname_1} ${firstname_1} <#if middlename_1?has_content> middlename_1</#if>
+                    </#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td />
+                <td colspan="7" class="add-text-td">(фамилия, имя, отчество заявителя/уполномоченного
+                    представителя) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+            </tr>
+        </table>
+        <table>
+            <tr class="all-tr">
+                <td class="main-text-td" style="width: 35%;">
+                    Документ, удостоверяющий личность:
+                </td>
+                <td class="border-bottom-td">
+                    <#if doc_name_1?has_content>
+                        ${doc_name_1}, серия ${series_1}, номер ${number_1},
+                    </#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="border-bottom-td">
+                    <#if doc_name_1?has_content>
+                        выдан ${issued_date_1} ${issued_by_1}
+                    </#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="add-text-td">
+                    (серия, номер, когда и кем выдан)
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="border-bottom-td" />
+            </tr>
+        </table>
+        <table>
+            <tr class="all-tr">
+                <td class="main-text-td" style="width: 50%;">
+                    Документ, подтверждающий полномочия представителя :
+                </td>
+                <td class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="add-text-td">
+                    (наименование, серия, номер, когда и кем выдан)
+                </td>
+            </tr>
+        </table>
+        <table>
+            <tr class="all-tr">
+                <td colspan="8" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="main-text-td">Проживающая (ий) по адресу: </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="border-bottom-td">
+                    <#if app_rep_address_fullAddress?has_content>
+                        ${app_rep_address_fullAddress}
+                    </#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="add-text-td">(указывается полный адрес места жительства,
+                    подтвержденный регистрацией места жительства </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="main-text-td">Адрес места фактического проживания: </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="add-text-td">(заполняется, если адрес места фактического
+                    проживания не совпадает с адресом места жительства или местом пребывания либо не имеется
+                    подтвержденного регистрацией места жительства и места пребывания) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="main-text-td">Прошу временно поместить в организацию для детей-сирот и детей,
+                    оставшихся без попечения
+                    родителей, моего несовершеннолетнего ребенка (детей) / подопечного: </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="border-bottom-td">
+                    <#if Fam?has_content>
+                        ${Fam} ${Im} <#if Otch?has_content>${Otch}</#if> ${Birthdate}
+                    </#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="add-text-td">(фамилия, имя, отчество (при наличии), дата
+                    рождения ребенка) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8">в связи с: </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="border-bottom-td">
+                    <#if prichina?has_content>
+                        ${prichina}
+                    </#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="add-text-td">(указать цель и причину временного помещения
+                    ребенка в Организацию) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8">на период: </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="border-bottom-td">
+                    <#if period_1?has_content>
+                        с ${period_1} <#if period_2?has_content>по ${period_2}</#if>
+                    </#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="add-text-td">(указать срок помещения) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="main-text-td">Представляю сведения о близких родственниках ребенка (детей): </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8">
+                    <div>
+                        <table>
+                            <tr class="all-tr">
+                                <td class="full-border-td">№ п/п </td>
+                                <td class="full-border-td">ФИО </td>
+                                <td class="full-border-td">Родственное отношение к ребёнку </td>
+                                <td class="full-border-td">Адрес проживания </td>
+                            </tr>
+                            <tr class="all-tr">
+                                <td class="full-border-td" />
+                                <td class="full-border-td" />
+                                <td class="full-border-td" />
+                                <td class="full-border-td" />
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="main-text-td">Я предупрежден(а), что в случае необоснованного отказа забрать
+                    ребенка в указанный в
+                    заявлении срок, а также отказа от участия в его воспитании, ко мне могут быть применены меры
+                    административного характера. </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="main-text-td">Я предупрежден(а), что в случае необоснованного отказа забрать
+                    ребенка в указанный в
+                    заявлении срок, а также отказа от участия в его воспитании, ко мне могут быть применены меры
+                    административного характера. </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8">Представляю следующие документы: </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8">
+                    <div>
+                        <table>
+                            <tr class="all-tr">
+                                <td class="full-border-td">№ п/п </td>
+                                <td class="full-border-td">Наименование документов </td>
+                                <td class="full-border-td">Количество экземпляров </td>
+                            </tr>
+                            <tr class="all-tr">
+                                <td class="full-border-td" />
+                                <td class="full-border-td" />
+                                <td class="full-border-td" />
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8" class="main-text-td">Способ получения результата предоставления государственной услуги
+                    (нужное отметить
+                    знаком «V»): </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="8">
+                    <div>
+                        <table>
+                            <tr class="all-tr">
+                                <td class="full-border-td" style="width: 5%;">
+                                    <#if question_3=="Лично в ведомстве">
+                                        ✓
+                                    </#if>
+                                </td>
+                                <td class="main-text-td" style="width: 95%;">в органе опеки и попечительства </td>
+                            </tr>
+                            <tr class="all-tr">
+                                <td class="full-border-td">
+                                    <#if question_3=="Почтой России">
+                                        ✓
+                                    </#if>
+                                </td>
+                                <td class="main-text-td">через организации федеральной почтовой связи. </td>
+                            </tr>
+                            <tr class="all-tr">
+                                <td class="full-border-td">
+                                    <#if question_3=="В личном кабинете">
+                                        ✓
+                                    </#if>
+                                </td>
+                                <td class="main-text-td">уведомление через ЕПГУ </td>
+                            </tr>
+                        </table>
+                    </div>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="main-text-td">Заявитель/представитель </td>
+                <td colspan="3" class="border-bottom-td">
+                    <#if surname_1?has_content>
+                        ${surname_1} ${firstname_1} <#if middlename_1?has_content> middlename_1</#if>
+                    <#elseif surname_2?has_content>
+                        ${surname_2} ${firstname_2} <#if middlename_2?has_content> middlename_2</#if>
+                    </#if>
+                </td>
+                <td />
+                <td colspan="2" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" />
+                <td colspan="3" class="add-text-td">(ФИО) </td>
+                <td />
+                <td colspan="2" class="add-text-td">(подпись) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" class="main-text-td">Дата подачи заявления </td>
+                <td ><u>${.vars["StatementDate"]}</u>г.</td>
+                <td colspan="5" />
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

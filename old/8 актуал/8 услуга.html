@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+    <meta charset="UTF-8" />
+    <style>
+        table {
+            border-collapse: collapse;
+            border: none;
+            margin: auto;
+            width: 210mm;
+        }
+        
+        td {
+            font-family: 'times new roman', times, serif;
+            font-size: 14px;
+        }
+
+        .all-tr {
+            height: 18px;
+        }
+
+        .main-text-td {
+            height: 18px;
+            vertical-align: bottom;
+            font-size: 14px;
+            text-align: justify;
+            text-indent: 20px;
+        }
+
+        .title-td {
+            height: 18px;
+            vertical-align: middle;
+            font-weight: bold;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .full-border-td {
+            vertical-align: middle;
+            font-size: 14px;
+            text-align: justify;
+            border: 1px solid;
+        }
+
+        .border-bottom-td {
+            border-bottom: 1px solid;
+            vertical-align: bottom;
+            text-align: justify;
+            font-size: 14px;
+        }
+
+        .add-text-td {
+            vertical-align: top;
+            text-align: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <table>
+            <tr class="all-tr">
+                <td style="width: 25%;"/>
+                <td style="width: 25%;"/>
+                <td colspan="3">В орган опеки и попечительства </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" />
+                <td style="width: 5%;">От </td>
+                <td colspan="2" class="border-bottom-td">
+					<#if surname_2?has_content>
+    					${surname_2} ${firstname_2} <#if middlename_2?has_content>${middlename_2}</#if>
+						<#elseif surname_1?has_content>
+    					${surname_1} ${firstname_1} <#if middlename_1?has_content>${middlename_1}</#if>
+					</#if>
+                </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" />
+                <td colspan="3">адрес регистрации(фактического проживания): </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" />
+                <td colspan="3" class="border-bottom-td">
+					<#if fact_fullAddress_2?has_content>
+    					Индекс: ${fact_index_2}, Город: ${fact_city_2}, Улица: ${fact_street_2} 
+    					<#if fact_house_2?has_content>Дом: ${fact_house_2}</#if>
+    					<#if fact_building_2?has_content>, Корп: ${fact_building_2}</#if>
+    					<#if fact_apartment_2?has_content>, Кв: ${fact_apartment_2}</#if>
+					</#if>
+				</td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" />
+                <td>тел.: </td>
+                <td colspan="2" class="border-bottom-td">
+					<#if phone_2?has_content>
+    					${phone_2}
+						<#elseif phone_1?has_content>
+    					${phone_1}
+					</#if>
+             	</td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" class="title-td">Заявление </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" class="main-text-td">Прошу разрешить изменить имя и (или) фамилию моему несовершеннолетнему ребенку </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" class="border-bottom-td">
+					<#if Fam?has_content>
+    					${Fam} ${im} 
+    					<#if Otch?has_content>${Otch}</#if>, ${Birth}
+					</#if>                
+             	</td>                
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" class="add-text-td">(Ф.И.О. ребенка , год рождения) </td>
+            </tr>
+            <tr class="all-tr">
+                <td >гражданина РФ, родившегося, </td>
+                <td colspan="4" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="3" />
+                <td colspan="2" class="add-text-td">(место рождения) </td>
+            </tr>
+            <tr class="all-tr">
+                <td >на имя и (или) фамилию </td>
+                <td colspan="4" class="border-bottom-td">
+					<#if fam_change?has_content>
+    					${fam_change} ${im_change}
+					</#if>      
+            	</td>
+            </tr>
+            <tr class="all-tr">
+                <td>в связи с </td>
+                <td colspan="4" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" />
+            </tr>
+            <tr class="all-tr">
+                <td class="main-text-td">Отец (мать) ребенка </td>
+                <td colspan="4" class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="2" />
+                <td colspan="3" class="add-text-td">(Ф.И.О. второго родителя) </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5">против смены имени и (или) фамилии ребенка не возражает. </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" />
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" class="main-text-td">Согласие от ребенка старше десяти лет на смену имени и (или) фамилии имеется. </td>
+            </tr>
+            <tr class="all-tr">
+                <td colspan="5" />
+            </tr>
+            <tr class="all-tr">
+                <td class="border-bottom-td">
+				<#if StatementDate?has_content>
+    					${StatementDate}
+					</#if>      	
+				</td>
+                <td colspan="3">г. </td>
+                <td class="border-bottom-td" />
+            </tr>
+            <tr class="all-tr">
+                <td />
+                <td colspan="3" />
+                <td style="width: 15%;" class="add-text-td">(подпись) </td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

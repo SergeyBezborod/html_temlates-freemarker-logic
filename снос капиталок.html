@@ -1,0 +1,401 @@
+<table align="right" style="width:50%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: center;">Начальнику Департамента архитектуры,</td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: center;">градостроительства и земельных отношений</td>
+        </tr>
+        <tr>
+            <td colspan="6" style="border: 0px solid; text-align: center;">Ултургашев И.И.</td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>Уведомление</b>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>о планируемом сносе объекта капитального строительства</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="right" style="width:30%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <u>${cDate?string("dd.MM.yyyy")}</u>г.
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                Департамент архитектуры, градостроительства и земельных отношений мэрии города Кызыла
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>1. Сведения о застройщике, техническом заказчике</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td colspan="3"
+                style="border: 1px solid; border-collapse: collapse; text-align: left; vertical-align: middle;">
+                1.1. Сведения о физическом лице, в случае, если застройщиком явялется физическое лицо:
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                1.1.1.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Фамилия, имя, отчество (при наличии)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                1.1.2.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Место жительства
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${order.requester.residenceAddress!''}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                1.1.3.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Реквизиты документа, удостоверяющего личность
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${order.requester.document.documentType.identityDocumentName!''}, серия:
+                ${order.requester.document.series!''}, номер: ${order.requester.document.number!''}, выдан:
+                ${order.requester.document.authority!''}, дата выдачи: ${order.requester.document.dateOfIssue!''}
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3"
+                style="border: 1px solid; border-collapse: collapse; text-align: left; vertical-align: middle;">
+                1.2. Сведения о юридическом лице, в случае если застройщиком или техническим заказчиком является
+                юридическое лицо:
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                1.2.1.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Наименование
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.additionalRequesters[0].NameUl!''}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                1.2.2.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Место нахождения
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.additionalRequesters[0].legalAddress!''}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                1.2.3.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Государственный регистрационный номер записи о государственной регистрации юридического лица в едином
+                государственном реестре юридических лиц, за исключением случая, если заявителем является иностранное
+                юридическое лицо
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.additionalRequesters[0].OgrnUl!''}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                1.2.4.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Идентификационный номер налогоплательщика, за исключением случая, если заявителем является иностранное
+                юридическое лицо
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.additionalRequesters[0].InnUl!''}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>2. Сведения о земельном участке</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                2.1.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Кадастровый номер земельного участка (при наличии)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.textfield_0}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                2.2.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Адрес или описание местоположения земельного участка
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                <#if form.KLADR_0FullAddr?has_content>${form.KLADR_0FullAddr!''}<#elseif form.checkbox_0=="on">
+                        ${form.textarea_0}</#if>
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                2.3.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Сведения о праве застройщика на земельный участок (правоустанавливающие документы)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.textarea_1}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                2.4.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Сведения о наличии прав иных лиц на земельный участок (при наличии таких лиц)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.textarea_2}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                <b>3. Сведения об объекте капитального строительства, подлежащем сносу</b>
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center"
+    style="width:95%; border-collapse: collapse; font-size:14px; font-family:times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                3.1.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Кадастровый номер объекта капитального строительства (при наличии)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.textfield_1}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                3.2.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Сведения о праве застройщика на объект капитального строительства (правоустанавливающие документы)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.textarea_3}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                3.3.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Сведения о наличии прав иных лиц на объект капитального строительства (при наличии таких лиц)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.textarea_4}
+            </td>
+        </tr>
+        <tr>
+            <td
+                style="width: 10%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                3.4.
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                Сведения о решении суда или органа местного самоуправления о сносе объекта капитального строительства
+                либо о наличии обязательства по сносу самовольной постройки в соответствии с земельным законодательством
+                Российской Федерации (при наличии таких решения либо обязательства)
+            </td>
+            <td
+                style="width: 45%; border: 1px solid; border-collapse: collapse; text-align: center; vertical-align: middle;">
+                ${form.textarea_5}
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family: times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 55%; border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Почтовый адрес и (или) адрес электронной почты для связи:
+            </td>
+            <td style="width: 45%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                ${order.requester.email!''}${form.additionalRequesters[0].EmailUl!''}
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                Настоящим уведомлением я <u>${order.requester.lastName!''} ${order.requester.firstName!''}
+                    ${order.requester.patronymic!''}${form.additionalRequesters[0].LastNameUl!''}
+                    ${form.additionalRequesters[0].FirstNameUl!''} ${form.additionalRequesters[0].MiddleNameUl!''}</u>
+                даю согласие на обработку персональных данных (в случае если
+                застройщиком
+                является физическое лицо).
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family: times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="width: 40%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;">
+                ${form.additionalRequesters[0].PositionUl!''}
+            </td>
+            <td style="width: 20%; border-bottom: 1px solid; text-align: left; vertical-align: bottom;"></td>
+            <td style="width: 40%; border-bottom: 1px solid; text-align: center; vertical-align: bottom;"></td>
+        </tr>
+        <tr>
+            <td style="width: 40%; border-bottom: 0px solid; text-align: center; vertical-align: top;">
+                (должность, в случае, если застройщиком или техническим заказчиком является юридическое
+                лицо)<br /><br />М.П.<br />(при наличии)
+            </td>
+            <td style="width: 20%; border-bottom: 0px solid; text-align: left; vertical-align: top;">(подпись)</td>
+            <td style="width: 40%; border-bottom: 0px solid; text-align: center; vertical-align: top;">(расшифровка)
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br />
+<table align="center" style="width:95%; font-size:14px; font-family: times new roman,times,serif;">
+    <tbody>
+        <tr>
+            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                К настоящему уведомлению прилагаются:
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                1.
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                2.
+            </td>
+        </tr>
+        <tr>
+            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                3.
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 20%; border-bottom: 0px solid; text-align: center; vertical-align: top;">(документы в
+                соответствии с частью 10 статьи 55.31 Градостроительного кодекса Российской Федерации (Собрание
+                законодательства Российской Федерации, 2005, N 1, ст. 16; 2018, N 32, ст. 5133, 5135))</td>
+        </tr>
+    </tbody>
+</table>

@@ -1,0 +1,372 @@
+<table align="center" style="width: 210mm;">
+    <tbody>
+        <tr style="height: 16px">
+            <td style="width: 100%; border: 0px solid;">
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width: 100%;">
+                                <table align="right" style="width: 45%; font-size:14px; font-family: times new roman,times,serif;">
+                                    <tbody>
+                                        <tr style="height: 16px">
+                                            <td colspan="5" style="border: 0px solid; text-align: left;">В комитет культурного наследия Саратовской
+                                                области</td>
+                                        </tr>
+                                        <tr style="height: 16px">
+                                            <td style="width: 25%; border: 0px solid; text-align: left;">Застройщик</td>
+                                            <td colspan="4" style="width: 75%; border-bottom: 1px solid; text-align: center;">
+                                                <#if fullname_2??>
+                                                    ${fullname_2}
+                                                <#elseif surname_2??>
+                                                    ${surname_2} ${firstname_2} <#if middlename_2??> ${middlename_2}</#if>
+                                                </#if> 
+                                            </td>
+                                        </tr>
+                                        <tr style="height: 16px">
+                                            <td style="width: 25%; border: 0px solid; text-align: center;"></td>
+                                            <td colspan="4"
+                                                style="width: 75%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                                (наименование юридического лица (Ф.И.О. физического лица))</td>
+                                        </tr>
+                                        <tr style="height: 16px">
+                                            <td colspan="5" style="border-bottom: 1px solid; text-align: center;">
+                                                <#if inn_2??>
+                                                    ИНН: ${inn_2} 
+                                                </#if>
+                                                <#if ogrn_2??>
+                                                    , ОГРН: ${ogrn_2}
+                                                </#if>
+                                                <#if org_reg_address_fullAddress??>
+                                                    , адрес: ${org_reg_address_fullAddress}
+                                                <#elseif fl_reg_address_fias??>
+                                                    , адрес: ${fl_reg_address_fulladdress}
+                                                <#elseif ip_reg_address_fullAddress??>
+                                                    , адрес: ${ip_reg_address_fullAddress}
+                                                <#elseif recipient_reg_address_fullAddress??>
+                                                    , адрес: ${recipient_reg_address_fullAddress}
+                                                </#if>
+                                                <#if phone_2??>
+                                                    , телефон: ${phone_2}
+                                                </#if>
+                                            </td>
+                                        </tr>
+                                        <tr style="height: 16px">
+                                            <td colspan="5" style="border: 0px solid; text-align: center;">
+                                                (ИНН, ОГРН, местонахождение, Ф.И.О. руководителя, телефон)
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:30%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width:50%; border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                                <b>ЗАЯВЛЕНИЕ от</b>
+                            </td>
+                            <td style="width:50%; border-bottom: 1px solid; text-align: center;">
+                                ${.vars["StatementDate"]}
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="border: 0px solid; text-align: left; text-indent: 20px;">
+                                Прошу внести изменения в разрешение на строительство
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width:5%; border: 0px solid; text-align: left;">от</td>
+                            <td style="width:30%; border-bottom: 1px solid; text-align: center;">
+                                <#if date_permit??>
+                                    ${date_permit}
+                                </#if>
+                            </td>
+                            <td style="width:5%; border: 0px solid; text-align: left;">г. №</td>
+                            <td style="width:30%; border-bottom: 1px solid; text-align: center;">
+                                <#if number_permit??>
+                                    ${number_permit}
+                                </#if>
+                            </td>
+                            <td style="width:30%; border: 0px solid; text-align: left;">, срок действия которого</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width:15%; border: 0px solid; text-align: left;">установлен до</td>
+                            <td style="width:30%; border-bottom: 1px solid; text-align: center;">
+                                <#if end_term_permit??>
+                                    ${end_term_permit}
+                                </#if>
+                            </td>
+                            <td style="width:25%; border: 0px solid; text-align: left;">г., наименование объекта</td>
+                            <td style="width:30%; border-bottom: 1px solid; text-align: center;"></td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="3" style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;"></td>
+                            <td style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (указать наименование объекта)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width:30%; border: 0px solid; text-align: left;">
+                                на земельном участке по адресу:
+                            </td>
+                            <td style="width:70%; border-bottom: 1px solid; text-align: center;">
+                                <#if address_plot_fullAddress??>
+                                    ${address_plot_fullAddress}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;"></td>
+                            <td style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (город, район, улица, номер участка)
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width:10%; border: 0px solid; text-align: left;">площадью</td>
+                            <td style="width:10%; border-bottom: 1px solid; text-align: center;"></td>
+                            <td style="width:20%; border: 0px solid; text-align: left;">кв. м, кадастровый №</td>
+                            <td style="width:20%; border-bottom: 1px solid; text-align: center;">
+                                <#if cadastral_number_plot??>
+                                    ${cadastral_number_plot}
+                                </#if>
+                            </td>
+                            <td style="width:10%; border: 0px solid; text-align: left;"></td>
+                            <td style="width:20%; border: 0px solid; text-align: center;"></td>
+                            <td style="width:10%; border: 0px solid; text-align: left;"></td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="7" style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (в соответствии с проектом организации строительства)
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="2" style="border: 0px solid; text-align: left; text-indent: 20px;">В связи с тем, что</td>
+                            <td colspan="5" style="border-bottom: 1px solid; text-align: center;">
+                                <#if reasons_changes??>
+                                    ${reasons_changes}
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="2"
+                                style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;"></td>
+                            <td colspan="5"
+                                style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (причины внесения изменений в разрешение на строительство)
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="7" style="border-bottom: 1px solid; text-align: center;"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td colspan="2" style="border: 0px solid; text-align: left; text-indent: 20px;">
+                                Приложения:
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td style="width: 5%; border: 0px solid; text-align: left;">
+                                1.
+                            </td>
+                            <td style="width: 95%; border-bottom: 1px solid; text-align: left;">
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td colspan="7" style="border: 0px solid; text-align: left; text-indent: 20px;">
+                                ЗАСТРОЙЩИК:
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td style="width: 25%; border-bottom: 1px solid; text-align: center;">
+                                <#if fullname_2??>
+                                    ${fullname_2}
+                                <#elseif surname_2??>
+                                    ${surname_2} ${firstname_2} <#if middlename_2??> ${middlename_2}</#if>
+                                </#if> 
+                            </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                            <td style="width: 25%; border-bottom: 1px solid; text-align: center;"></td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                            <td style="width: 25%; border-bottom: 1px solid; text-align: center;"></td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                            <td rowspan="2" style="width: 10%; border: 0px solid; text-align: center; vertical-align: middle;">
+                                МП
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td
+                                style="width: 25%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (должность)</td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                            <td
+                                style="width: 25%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (подпись)
+                            </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+                            <td
+                                style="width: 25%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (фамилия,
+                                И.О.)</td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;"></td>
+
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                                <b>Согласие заявителя яна обработку персональных данных</b>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width: 5%; border: 0px solid; text-align: left; text-indent: 20px;">
+                                Я,
+                            </td>
+                            <td style="width: 95%; border-bottom: 1px solid; text-align: center;">
+                                <#if fullname_1??>
+                                    ${fullname_1}
+                                <#elseif surname_1??>
+                                    ${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if>
+                                <#elseif fullname_2??>
+                                    ${fullname_2}
+                                <#elseif surname_2??>
+                                    ${surname_2} ${firstname_2} <#if middlename_2??>${middlename_2}</#if>
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="2"
+                                style="border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (фамилия, имя, отчество)
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="2" style="border: 0px solid; text-align: left;">
+                                даю согласие в соответствии со статьей 9 Федерального закона от 27 июля
+                                2006 года N 152-ФЗ "О персональных данных" на автоматизированную, а также
+                                без использования средств автоматизации, обработку и использование моих
+                                персональных данных, содержащихся в настоящем заявлении, с целью
+                                организации предоставления государственной услуги.
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="2" style="border: 0px solid; text-align: left; text-indent: 20px;">
+                                Настоящее заявление действует на период до истечения сроков хранения
+                                соответствующей информации или документов, содержащих указанную информацию,
+                                определяемых в соответствии с законодательством Российской Федерации.
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="2" style="border: 0px solid; text-align: left; text-indent: 20px;">
+                                На представление информации, доступ к которой ограничен федеральными
+                                законами, в орган, предоставляющий государственную услугу, орган,
+                                предоставляющий муниципальную услугу, либо подведомственную
+                                государственному органу или органу местного самоуправления организацию,
+                                участвующую в предоставлении государственных и муниципальных услуг,
+                                предусмотренных частью 1 статьи 1 Федерального закона от 27 июля 2010 года
+                                N 210-ФЗ "Об организации предоставления государственных и муниципальных
+                                услуг", на основании межведомственных запросов, либо в организацию,
+                                указанную в части 1.1 статьи 16 указанного Федерального закона, согласен.
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td colspan="2" style="border: 0px solid; text-align: left; text-indent: 20px;">
+                                Отзыв заявления осуществляется в соответствии с законодательством
+                                Российской Федерации.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr style="height: 16px">
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;">
+                                ${.vars["StatementDate"]}
+                            </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;">
+
+                            </td>
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;">
+
+                            </td>
+                            <td style="width: 5%; border: 0px solid; text-align: center;">
+
+                            </td>
+                            <td style="width: 30%; border-bottom: 1px solid; text-align: center;">
+                                <#if fullname_1??>
+                                    ${fullname_1}
+                                <#elseif surname_1??>
+                                    ${surname_1} ${firstname_1} <#if middlename_1??>${middlename_1}</#if>
+                                <#elseif fullname_2??>
+                                    ${fullname_2}
+                                <#elseif surname_2??>
+                                    ${surname_2} ${firstname_2} <#if middlename_2??>${middlename_2}</#if>
+                                </#if>
+                            </td>
+                        </tr>
+                        <tr style="height: 16px">
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (дата)
+                            </td>
+                            <td
+                                style="width: 5%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                            </td>
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (подпись)
+                            </td>
+                            <td
+                                style="width: 5%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                            </td>
+                            <td
+                                style="width: 30%; border: 0px solid; text-align: center; vertical-align: top; font-size: 12;">
+                                (расшифровка подписи заявителя (представителя))
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    </tbody>
+</table>

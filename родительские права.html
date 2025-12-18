@@ -1,0 +1,121 @@
+<table style="width:95%;"></table>
+	<tbody>
+		<tr>
+			<td>
+				<table align="right" style="width:60%; font-size:14px; font-family:times new roman,times,serif;">
+					<tbody>
+						<tr>
+							<td colspan="2" style="border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								В Министерство образования Республики Тыва
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 5%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+								от:
+							</td>
+							<td style="width: 95%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+								${order.requester.lastName!''} ${order.requester.firstName!''} ${order.requester.patronymic!''}
+							</td>
+						</tr>
+						<tr>
+							<td style="width: 30%; border: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;">
+                                Проживающей(его) по адресу:
+                            </td>
+							<td style="width: 70%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+                                ${order.requester.residenceAddress!''}
+							</td>
+						</tr>
+                        <tr>
+							<td style="width: 15%; border: 0px solid; text-align: left; vertical-align: bottom">
+                                Телефон:
+                            </td>
+							<td style="width: 85%; border-bottom: 1px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">
+                                ${order.requester.mobilePhone!''}
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				<br /><br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr>
+                            <td style="border-bottom: 0px solid; text-align: center; vertical-align: bottom;">
+                                ЗАЯВЛЕНИЕ
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr>
+                            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                                Прошу выдать справку об отсутствии решения о лишении (ограничении) меня родительских прав в отношении моих детей:
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <#list form.cloneablePanel_0 as childInfo>
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr>
+                            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                                ${childInfo?counter}. ${childInfo.textfield_0} ${childInfo.textfield_1} ${childInfo.textfield_2}, дата рождения: ${childInfo.datefield_0} 
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                </#list>
+                <br />
+                <table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif;">
+                    <tbody>
+                        <tr>
+                            <td style="border-bottom: 0px solid; text-align: left; vertical-align: bottom;">
+                                Прилагаю следующие документы:<br />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                                1.<br />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                                2.<br />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                                3.<br />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                                4.<br />
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="border-bottom: 1px solid; text-align: left; vertical-align: bottom;">
+                                5.<br />
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br />
+                <br />
+				<table align="center" style="width:95%; font-size:14px; font-family:times new roman,times,serif; border-collapse: collapse;">
+					<tr>
+						<td style="width: 45%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+						<td style="width: 10%; border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+						<td style="width: 45%; border-bottom: 1px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+					</tr>
+					<tr>
+						<td style="width: 45%; border-bottom: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">(подпись)</td>
+						<td style="width: 10%; border-bottom: 0px solid; text-align: left; vertical-align: bottom; font-size: 12pt;"></td>
+						<td style="width: 45%; border-bottom: 0px solid; text-align: center; vertical-align: bottom; font-size: 12pt;">(дата)</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</tbody>
+</table>
